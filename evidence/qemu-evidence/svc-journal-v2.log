@@ -1,0 +1,5 @@
+Z50_PORT shared_devices_from_z30=1 z50_platform_validated=0 video_encoding=0
+Z50_RECOVERY_HYPOTHESIS absent_flash_12020000_13ffffff=erased_ff; original_payload_unchanged
+Z50_DRIVER_HYPOTHESIS serial_fifo_depth=16 system_input_0428002c=0 data_path=unmodeled
+Z50_PLATFORM_HYPOTHESIS initial_state=synthetic-zero ready_bit=1 latency_ns=1000
+Z50_RESEARCH_IMAGE sha256=e1a344fadf1aceea74baeee598dafc1c1b7ffa6b6121ccf5aa3d596dbeeec82f flash_verified=0

@@ -1,0 +1,15 @@
+{
+ "mode": "full",
+ "files": 6359,
+ "ok": 6338,
+ "bad": 21,
+ "pct": 99.67,
+ "first_error_classes": {
+  "subscripted value is neither array nor pointer nor vector": 15,
+  "subscripted value is pointer to function": 2,
+  "invalid type argument of unary '…' (have '…' {aka '": 1,
+  "invalid operands to binary * (have 'undefined4 (*)(int,  in": 1,
+  "conflicting types for '…'; have '…'": 1,
+  "invalid operands to binary": 1
+ }
+}

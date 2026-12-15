@@ -1,0 +1,27 @@
+{
+  "ok": 474,
+  "bad": 26,
+  "classes": {
+    "undeclared": 9,
+    "request for member": 2,
+    "aggregate value used where an integer was expected": 1,
+    "invalid use of array": 4,
+    "called object is not a function or function pointe": 5,
+    "expected identifier or '(' before ')' token": 1,
+    "expected expression": 2,
+    "conflicting types": 1,
+    "expected identifier or '(' before '==' token": 1
+  },
+  "undeclared": {
+    "sensor_ctx": 2,
+    "_local_8": 2,
+    "sensor_req_ctx": 1,
+    "DAT_c233280c_1": 1,
+    "mux_box_colr": 1,
+    "buffer_pool_static_table": 1,
+    "uRamc20aca9f": 1
+  },
+  "members": {
+    "_2_2_": 2
+  }
+}

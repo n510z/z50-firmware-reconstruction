@@ -1,0 +1,22 @@
+{
+  "mode": "diff",
+  "mine_image": "EG-RECON.BIN (source-only build)",
+  "cases": 62,
+  "equal": 62,
+  "unequal": 0,
+  "funcs": {
+    "memcpy": {
+      "cases": 31,
+      "mismatched": 0,
+      "first_bad": null,
+      "equivalent": true
+    },
+    "memset": {
+      "cases": 31,
+      "mismatched": 0,
+      "first_bad": null,
+      "equivalent": true
+    }
+  },
+  "verdict": "PASS"
+}

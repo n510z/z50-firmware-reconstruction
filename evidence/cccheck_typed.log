@@ -1,0 +1,21 @@
+cc-check: 400 files, gcc=C:/msys64/mingw64/bin/gcc.exe
+  100/400 ok=26 bad=74
+  200/400 ok=60 bad=140
+  300/400 ok=87 bad=213
+  400/400 ok=120 bad=280
+result: ok=120 (30.0%) bad=280
+  FAIL	103a1da8_FUN_103a1da8.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmph97kl663.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x103a\103a1da8_FUN_103a1da8.c:28:11: error: too many argument
+  FAIL	103f6134_FUN_103f6134.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpvfm81e0o.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x103f\103f6134_FUN_103f6134.c:38:3: error: too few arguments 
+  FAIL	1037f7ec_FUN_1037f7ec.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp8afm325b.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\display\1037f7ec_FUN_1037f7ec.c:25:11: error: '_DAT_c2029d34' und
+  FAIL	11ad311a_FUN_11ad311a.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpjxce2w8s.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\wireless\core\11ad311a_FUN_11ad311a.c:19:3: error: '_DAT_c1244344' undecla
+  FAIL	119faf08_FUN_119faf08.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpoudtl_45.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\drivers\soc\119faf08_FUN_119faf08.c:17:1: error: conflicting types for 'FU
+  FAIL	10452ba6_FUN_10452ba6.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpus8hlxef.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\display\10452ba6_FUN_10452ba6.c:22:27: error: 'DAT_1067b974' unde
+  FAIL	10357d50_FUN_10357d50.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpxvwwqb_f.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\ptp\10357d50_FUN_10357d50.c:20:9: error: invalid use of void expr
+  FAIL	100fec1c_FUN_100fec1c.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpugvr0deb.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\drivers\shutter\100fec1c_FUN_100fec1c.c:31:15: error: invalid use of void 
+  FAIL	100e3fca_FUN_100e3fca.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmppodbu1qt.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\core\runtime-stubs\100e3fca_FUN_100e3fca.c:19:3: error: '_DAT_2006851c' un
+  FAIL	103119d8_FUN_103119d8.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpifdn3b6a.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x1031\103119d8_FUN_103119d8.c:21:3: error: 'DAT_c182be70' und
+  FAIL	103515bc_FUN_103515bc.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpyf7sz6e6.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\ptp\103515bc_FUN_103515bc.c:22:11: error: too few arguments to fu
+  FAIL	104d0198_FUN_104d0198.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpvdt1b_uw.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\network\104d0198_FUN_104d0198.c:43:7: error: 'DAT_c18e6928' undec
+  FAIL	11b2d8cc_FUN_11b2d8cc.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpst8lu8c4.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x11b2\11b2d8cc_FUN_11b2d8cc.c:41:17: error: '_DAT_001e205c' u
+  FAIL	11b0ae98_FUN_11b0ae98.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp4o6rb24p.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x11b0\11b0ae98_FUN_11b0ae98.c:47:11: error: '_DAT_001986c8' u
+  FAIL	101ca7da_thunk_101ca7da_FUN_10163a94.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmppfn3ha23.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\audio\101ca7da_thunk_101ca7da_FUN_10163a94.c:52:11: error: too ma

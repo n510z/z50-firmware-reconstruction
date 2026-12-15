@@ -1,0 +1,12 @@
+type_seed.json: 2772 entries (2692 func, 80 data/reg), 57 сигнатур tk_*, 6 structures, 1 ARM entries -> %USERPROFILE%\Desktop\firewere\build\type_seed.json
+>> -postScript %USERPROFILE%\Desktop\firewere\tools\ghidra-server\Z50FullExport.java %USERPROFILE%\Desktop\firewere\build\ghidra-typed\export 12 -scriptPath %USERPROFILE%\Desktop\firewere\tools\ghidra-server
+OK: _MODULE.md обновлено: 99; INDEX.csv: +callers/callees_resolved
+functions in export: 47052
+written: 47052 entries (missing src: 0) in 656.3s
+modules: 125
+export done in 1880s -> %USERPROFILE%\Desktop\firewere\build\ghidra-typed\export
+{
+  "export_dir": "%USERPROFILE%\\Desktop\\firewere\\build\\ghidra-typed\\export",
+  "seconds": 1880
+}
+EXIT=0

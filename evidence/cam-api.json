@@ -1,0 +1,1899 @@
+{
+ "events": {
+  "0x1000": "CAM_INIT_ACCEPT",
+  "0x1001": "CAM_DEINIT_ACCEPT",
+  "0x1002": "CAM_GETLOCALADDR_ACCEPT",
+  "0x1003": "CAM_SETLOCALCOD_ACCEPT",
+  "0x1004": "CAM_SETLOCALNAME_ACCEPT",
+  "0x1005": "CAM_GETLOCALNAME_ACCEPT",
+  "0x1006": "CAM_SETACCESSMODE_ACCEPT",
+  "0x1007": "CAM_SETCONNMASTERROLE_ACCEPT",
+  "0x1008": "CAM_SETSECURITY_ACCEPT",
+  "0x1009": "CAM_SETDEBUGMODE_ACCEPT",
+  "0x100a": "CAM_SETPIN_ACCEPT",
+  "0x100b": "CAM_SSPCONFIRM_ACCEPT",
+  "0x100c": "CAM_SSPPASSKEY_ACCEPT",
+  "0x100d": "CAM_EXTRACTADDR_ACCEPT",
+  "0x100e": "CAM_INQUIRY_ACCEPT",
+  "0x100f": "CAM_CANCELINQUIRY_ACCEPT",
+  "0x1010": "CAM_GETREMOTENAME_ACCEPT",
+  "0x1011": "CAM_CANCELGETREMOTENAME_ACCEPT",
+  "0x1012": "CAM_GETRSSI_ACCEPT",
+  "0x1013": "CAM_QUERYSDP_ACCEPT",
+  "0x1014": "CAM_CANCELQUERY_ACCEPT",
+  "0x1015": "CAM_SAVEDDB_ACCEPT",
+  "0x1016": "CAM_SETDDB_ACCEPT",
+  "0x1017": "CAM_QUERYDDB_ACCEPT",
+  "0x1018": "CAM_ENUMDDB_ACCEPT",
+  "0x1019": "CAM_DELETEDDB_ACCEPT",
+  "0x101a": "CAM_REQSNIFF_ACCEPT",
+  "0x101b": "CAM_REQUNSNIFF_ACCEPT",
+  "0x101c": "CAM_ENTERSLEEPMODE_ACCEPT",
+  "0x101d": "CAM_LEAVESLEEPMODE_ACCEPT",
+  "0x1100": "CAM_SPPOPEN_ACCEPT",
+  "0x1101": "CAM_SPPRESPOND_ACCEPT",
+  "0x1102": "CAM_SPPCLOSE_ACCEPT",
+  "0x1103": "CAM_SPPREAD_ACCEPT",
+  "0x1104": "CAM_SPPWRITE_ACCEPT",
+  "0x1105": "CAM_SPPMODEM_ACCEPT",
+  "0x1200": "CAM_FTPSERVEROPEN_ACCEPT",
+  "0x1201": "CAM_FTPSERVERCLOSE_ACCEPT",
+  "0x1202": "CAM_FTPSERVERRESPOND_ACCEPT",
+  "0x1203": "CAM_FTPSERVERABORT_ACCEPT",
+  "0x1204": "CAM_FTPCONNECT_ACCEPT",
+  "0x1205": "CAM_FTPDISCONNECT_ACCEPT",
+  "0x1206": "CAM_FTPSETFOLDER_ACCEPT",
+  "0x1207": "CAM_FTPGETFOLDERLISTING_ACCEPT",
+  "0x1208": "CAM_FTPWRITE_ACCEPT",
+  "0x1209": "CAM_FTPREAD_ACCEPT",
+  "0x120a": "CAM_FTPPULLOBJECT_ACCEPT",
+  "0x120b": "CAM_FTPPUSHOBJECT_ACCEPT",
+  "0x2000": "CAM_LEINIT_ACCEPT",
+  "0x2001": "CAM_LEDEINIT_ACCEPT",
+  "0x2002": "CAM_LESETRANDOMADDRESS_ACCEPT",
+  "0x2003": "CAM_LEGETADVERTTXPOWER_ACCEPT",
+  "0x2004": "CAM_LESTARTSCANNING_ACCEPT",
+  "0x2005": "CAM_LESTOPSCANNING_ACCEPT",
+  "0x2006": "CAM_LESETVENDORADVERTISINGDATA_ACCEPT",
+  "0x2007": "CAM_LESETADVERTDATA_ACCEPT",
+  "0x2008": "CAM_LESETSCANRSPDATA_ACCEPT",
+  "0x2009": "CAM_LESETADVERTPARMS_ACCEPT",
+  "0x200a": "CAM_LESTARTADVERTISING_ACCEPT",
+  "0x200b": "CAM_LESTOPADVERTISING_ACCEPT",
+  "0x200c": "CAM_LEEXTRACTUUID_ACCEPT",
+  "0x200d": "CAM_LEEXTRACTBTDEVADDR_ACCEPT",
+  "0x2100": "CAM_GATTCCONNECT_ACCEPT",
+  "0x2101": "CAM_GATTCDISCONNECT_ACCEPT",
+  "0x2102": "CAM_GATTCDISCOVERSERVICE_ACCEPT",
+  "0x2103": "CAM_GATTCDISCOVERCHARACTERISTIC_ACCEPT",
+  "0x2104": "CAM_GATTCREADCHARACTERISTICVALUE_ACCEPT",
+  "0x2105": "CAM_GATTCWRITECHARACTERISTICVALUE_ACCEPT",
+  "0x2106": "CAM_GATTC_SETNOTIFY_ACCEPT",
+  "0x2200": "CAM_GATTSREGISTER_ACCEPT",
+  "0x2201": "CAM_GATTSUNREGISTER_ACCEPT",
+  "0x2202": "CAM_GATTSINITSERVICE_ACCEPT",
+  "0x2203": "CAM_GATTSADDCHARACTERISTIC_ACCEPT",
+  "0x2204": "CAM_GATTSREADCHARACTERISTICRESPONSE_ACCEPT",
+  "0x2205": "CAM_GATTSDISCONNECT_ACCEPT",
+  "0x2206": "CAM_GATTS_WRITECHARACTERISTICRESPONSE_ACCEPT",
+  "0x2207": "CAM_GATTSNOTIFYCHARACTERISTIC_ACCEPT",
+  "0x2208": "CAM_GATTSINDICATECHARACTERISTIC_ACCEPT",
+  "0x2209": "CAM_GATTSSETDEVICEINFOSERVICE_ACCEPT",
+  "0x4000": "CAM_ACCESS_COMPLETE",
+  "0x4001": "CAM_PIN_REQ",
+  "0x4002": "CAM_CONFIRM_REQ",
+  "0x4003": "CAM_PASSKEY_REQ",
+  "0x4004": "CAM_PASSKEY_NOTIFY",
+  "0x4005": "CAM_PAIRING_COMPLETE",
+  "0x4006": "CAM_INQUIRY_DEVICE",
+  "0x4007": "CAM_INQUIRY_COMPLETE",
+  "0x4008": "CAM_GETNAME_COMPLETE",
+  "0x4009": "CAM_GETRSSI_COMPLETE",
+  "0x400a": "CAM_QUERY_COMPLETE",
+  "0x400b": "CAM_DDB_UPDATE",
+  "0x400c": "CAM_POWER_CHANGE",
+  "0x400d": "CAM_LINK_CONNECT",
+  "0x400e": "CAM_LINK_DISCONNECT",
+  "0x4100": "CAM_SPP_CONNECT",
+  "0x4101": "CAM_SPP_REQ",
+  "0x4102": "CAM_SPP_DISCONNECT",
+  "0x4103": "CAM_SPP_READ",
+  "0x4104": "CAM_SPP_WRITE",
+  "0x4105": "CAM_SPP_MODEM",
+  "0x4200": "CAM_FTP_CONNECT",
+  "0x4201": "CAM_FTP_REQ",
+  "0x4202": "CAM_FTP_DISCONNECT",
+  "0x4203": "CAM_FTP_SETFOLDER_REQ",
+  "0x4204": "CAM_FTP_SETFOLDER",
+  "0x4205": "CAM_FTP_READ_REQ",
+  "0x4206": "CAM_FTP_WRITE_REQ",
+  "0x4207": "CAM_FTP_PULL_REQ",
+  "0x4208": "CAM_FTP_PULL_COMPLETE",
+  "0x4209": "CAM_FTP_PUSH_REQ",
+  "0x420a": "CAM_FTP_PUSH_COMPLETE",
+  "0x5000": "CAM_LE_SCAN_REPORT",
+  "0x5001": "CAM_LE_ADVERT_STARTED",
+  "0x5002": "CAM_LE_ADVERT_STOPPED",
+  "0x5003": "CAM_LE_UPDATE_LINK",
+  "0x5100": "CAM_GATT_CONNECT",
+  "0x5101": "CAM_GATT_DISCONNECT",
+  "0x5102": "CAM_GATTC_DISCOVER_SERVICE",
+  "0x5103": "CAM_GATTC_DISCOVER_CHARACTER",
+  "0x5104": "CAM_GATTC_CHARACTER_READ",
+  "0x5105": "CAM_GATTC_CHARACTER_WRITE",
+  "0x5106": "CAM_GATTC_NOTIFY_UPDATE",
+  "0x5107": "CAM_GATTS_CHARACTER_READ_REQ",
+  "0x5108": "CAM_GATTS_CHARACTER_WRITE_REQ",
+  "0x5109": "CAM_GATTS_NOTIFY_REQ",
+  "0x510a": "CAM_GATTS_NOTIFY_COMPLETE",
+  "0x510b": "CAM_GATTS_INDICATE_REQ",
+  "0x510c": "CAM_GATTS_INDICATE_COMPLETE",
+  "0x6110": "CAM_IAP_OPEN",
+  "0x6111": "CAM_IAP_CLOSE",
+  "0x6112": "CAM_IAP_AUTH",
+  "0x6113": "CAM_IAP_READ",
+  "0x6114": "CAM_IAP_WRITE",
+  "0x6115": "CAM_IAP_STREAM",
+  "0x6116": "CAM_IAP_AUTHIOS",
+  "0x7000": "CAM_WIFIINIT_ACCEPT",
+  "0x7001": "CAM_WIFIDEINIT_ACCEPT",
+  "0x7002": "CAM_WIFISOFTAPSTART_ACCEPT",
+  "0x7003": "CAM_WIFISOFTAPSTOP_ACCEPT",
+  "0x7004": "CAM_WIFISOFTAPDEAUTH_ACCEPT",
+  "0x7005": "CAM_WIFISOFTAPCHANNELSWITCH_ACCEPT",
+  "0x7006": "CAM_WIFIPRINTLOG_ACCEPT",
+  "0x7007": "CAM_WIFIGETSTATUS_ACCEPT",
+  "0x7008": "CAM_WIFIGETVERSION_ACCEPT",
+  "0x7009": "CAM_WIFIGETMAC_ACCEPT",
+  "0x700a": "CAM_WIFISETCOUNTRYCODE_ACCEPT",
+  "0x700b": "CAM_WIFIGETCHANNELLIST_ACCEPT",
+  "0x700c": "CAM_WIFISCAN_ACCEPT",
+  "0x700d": "CAM_WIFICONNECT_ACCEPT",
+  "0x700e": "CAM_WIFIDISCONNECT_ACCEPT",
+  "0x700f": "CAM_WIFINETIFUP_ACCEPT",
+  "0x8000": "CAM_WPSREGINIT_ACCEPT",
+  "0x8001": "CAM_WPSREGDEINIT_ACCEPT",
+  "0x8002": "CAM_WPSREGSTART_ACCEPT",
+  "0x8003": "CAM_WPSREGCANCEL_ACCEPT",
+  "0x8004": "CAM_WPSENLINIT_ACCEPT",
+  "0x8005": "CAM_WPSENLDEINIT_ACCEPT",
+  "0x8006": "CAM_WPSENLSTART_ACCEPT",
+  "0x8007": "CAM_WPSENLCANCEL_ACCEPT",
+  "0x8008": "CAM_WPSENLCREATEPINCODE_ACCEPT",
+  "0x9000": "CAM_WIFI_CONNECTED",
+  "0x9001": "CAM_WIFI_DISCONNECTED",
+  "0x9002": "CAM_WIFI_AUTH_EVT",
+  "0x9003": "CAM_WIFI_ASSOC",
+  "0x9004": "CAM_WIFI_DEAUTH_EVT",
+  "0x9005": "CAM_WIFI_DISASSOC",
+  "0x9006": "CAM_WIFI_DEAUTH",
+  "0x9007": "CAM_WIFI_WPA_SUCCESS",
+  "0x9008": "CAM_WIFI_WPA_FAILED",
+  "0x9009": "CAM_WIFI_AUTHORIZED",
+  "0x900a": "CAM_WIFI_SCAN_FINISHED",
+  "0x900b": "CAM_WIFI_DHCPC_IP_ASSIGNED",
+  "0x900c": "CAM_WIFI_DHCPC_AUTOIP_ASSIGNED",
+  "0x900d": "CAM_WIFI_DHCPC_FAILED",
+  "0x900e": "CAM_WIFI_CONNECT_FINISHED",
+  "0xa000": "CAM_WPS_REG_OK",
+  "0xa001": "CAM_WPS_REG_NG",
+  "0xa002": "CAM_WPS_REG_TIMEOUT",
+  "0xa003": "CAM_WPS_REG_CANCELED",
+  "0xa004": "CAM_WPS_REG_PIN_UNMATCH",
+  "0xa005": "CAM_WPS_REG_SESSION_OVERLAP",
+  "0xa006": "CAM_WPS_ENL_OK",
+  "0xa007": "CAM_WPS_ENL_CONNECTED",
+  "0xa008": "CAM_WPS_ENL_NG",
+  "0xa009": "CAM_WPS_ENL_TIMEOUT",
+  "0xa00a": "CAM_WPS_ENL_CANCELED",
+  "0xa00b": "CAM_WPS_ENL_SCAN_ERROR",
+  "0xa00c": "CAM_WPS_ENL_SCAN_TIMEOUT",
+  "0xa00d": "CAM_WPS_ENL_SESSION_OVERLAP",
+  "0xa00e": "CAM_WPS_ENL_CONNECT_ERROR"
+ },
+ "commands": [
+  {
+   "cmd": 0,
+   "name": "CAM_Init",
+   "impl": "0xc1093e5e",
+   "wrapper": "0xc1018e46",
+   "core": "0xc109515e",
+   "msg": "0x01/0x02",
+   "signals": {
+    "L": "CAM_Init",
+    "T": "CAM_INIT_ACCEPT",
+    "C": "CAM_INIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 1,
+   "name": "CAM_Deinit",
+   "impl": "0xc1093e90",
+   "wrapper": "0xc1018e56",
+   "core": "0xc1095190",
+   "msg": "0x01/0x03",
+   "signals": {
+    "L": "CAM_Deinit",
+    "T": "CAM_DEINIT_ACCEPT",
+    "C": "CAM_DEINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 2,
+   "name": "CAM_GetLocalAddr",
+   "impl": "0xc1093ea4",
+   "wrapper": "0xc1018e5e",
+   "core": "0xc10951ba",
+   "msg": "0x01/0x04",
+   "signals": {
+    "L": "CAM_GetLocalAddr",
+    "T": "CAM_GETLOCALADDR_ACCEPT",
+    "C": "CAM_GETLOCALADDR_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 3,
+   "name": "CAM_SetLocalCOD",
+   "impl": "0xc1093ec0",
+   "wrapper": "0xc1018e68",
+   "core": "0xc10951e8",
+   "msg": "0x01/0x05",
+   "signals": {
+    "L": "CAM_SetLocalCOD",
+    "T": "CAM_SETLOCALCOD_ACCEPT",
+    "C": "CAM_SETLOCALCOD_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 4,
+   "name": "CAM_SetLocalName",
+   "impl": "0xc1093ed4",
+   "wrapper": "0xc1018e72",
+   "core": "0xc1095216",
+   "msg": "0x01/0x06",
+   "signals": {
+    "L": "CAM_SetLocalName",
+    "T": "CAM_SETLOCALNAME_ACCEPT",
+    "C": "CAM_SETLOCALNAME_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 5,
+   "name": "CAM_GetLocalName",
+   "impl": "0xc1093efe",
+   "wrapper": "0xc1018e7c",
+   "core": "0xc109524e",
+   "msg": "0x01/0x07",
+   "signals": {
+    "L": "CAM_GetLocalName",
+    "T": "CAM_GETLOCALNAME_ACCEPT",
+    "C": "CAM_GETLOCALNAME_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 6,
+   "name": "CAM_SetAccessMode",
+   "impl": "0xc1093f1a",
+   "wrapper": "0xc1018e86",
+   "core": "0xc109527c",
+   "msg": "0x01/0x08",
+   "signals": {
+    "T": "CAM_SETACCESSMODE_ACCEPT",
+    "C": "CAM_SETACCESSMODE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 7,
+   "name": "CAM_SetConnMasterRole",
+   "impl": "0xc1093f2e",
+   "wrapper": "0xc1018e90",
+   "core": "0xc10952aa",
+   "msg": "0x01/0x09",
+   "signals": {
+    "L": "CAM_SetConnMasterRole",
+    "T": "CAM_SETCONNMASTERROLE_ACCEPT",
+    "C": "CAM_SETCONNMASTERROLE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 8,
+   "name": "CAM_SetSecurity",
+   "impl": "0xc1093f42",
+   "wrapper": "0xc1018e9a",
+   "core": "0xc10952d8",
+   "msg": "0x01/0x0a",
+   "signals": {
+    "L": "CAM_SetSecurity",
+    "T": "CAM_SETSECURITY_ACCEPT",
+    "C": "CAM_SETSECURITY_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 9,
+   "name": "CAM_SetDebugMode",
+   "impl": "0xc1093f56",
+   "wrapper": "0xc1018ea8",
+   "core": "0xc109530a",
+   "msg": "0x01/0x0b",
+   "signals": {
+    "L": "CAM_SetDebugMode",
+    "T": "CAM_SETDEBUGMODE_ACCEPT",
+    "C": "CAM_SETDEBUGMODE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 10,
+   "name": "CAM_SetPin",
+   "impl": "0xc1093f6a",
+   "wrapper": "0xc1018eb2",
+   "core": "0xc1095338",
+   "msg": "0x01/0x0c",
+   "signals": {
+    "L": "CAM_SetPin",
+    "T": "CAM_SETPIN_ACCEPT",
+    "C": "CAM_SETPIN_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 11,
+   "name": "CAM_SspConfirm",
+   "impl": "0xc1093f86",
+   "wrapper": "0xc1018ec0",
+   "core": "0xc1095398",
+   "msg": "0x01/0x0d",
+   "signals": {
+    "L": "CAM_SspConfirm",
+    "T": "CAM_SSPCONFIRM_ACCEPT",
+    "C": "CAM_SSPCONFIRM_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 12,
+   "name": "CAM_SspPassKey",
+   "impl": "0xc1093fa2",
+   "wrapper": "0xc1018ece",
+   "core": "0xc10953ca",
+   "msg": "0x01/0x0e",
+   "signals": {
+    "L": "CAM_SspPassKey",
+    "T": "CAM_SSPPASSKEY_ACCEPT",
+    "C": "CAM_SSPPASSKEY_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 13,
+   "name": "CAM_ExtractAddr",
+   "impl": "0xc1093fd4",
+   "wrapper": "0xc1018edc",
+   "core": "0xc1095422",
+   "msg": "0x01/0x0f",
+   "signals": {
+    "L": "CAM_ExtractAddr",
+    "T": "CAM_EXTRACTADDR_ACCEPT",
+    "C": "CAM_EXTRACTADDR_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 14,
+   "name": "CAM_Inquiry",
+   "impl": "0xc1093ff4",
+   "wrapper": "0xc1018eea",
+   "core": "0xc1095454",
+   "msg": "0x01/0x10",
+   "signals": {
+    "L": "CAM_Inquiry",
+    "T": "CAM_INQUIRY_ACCEPT",
+    "C": "CAM_INQUIRY_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 15,
+   "name": "CAM_CancelInquiry",
+   "impl": "0xc1094008",
+   "wrapper": "0xc1018ef8",
+   "core": "0xc1095486",
+   "msg": "0x01/0x11",
+   "signals": {
+    "L": "CAM_CancelInquiry",
+    "T": "CAM_CANCELINQUIRY_ACCEPT",
+    "C": "CAM_CANCELINQUIRY_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 16,
+   "name": "CAM_GetRemoteName",
+   "impl": "0xc109401c",
+   "wrapper": "0xc1018f00",
+   "core": "0xc10954b0",
+   "msg": "0x01/0x12",
+   "signals": {
+    "L": "CAM_GetRemoteName",
+    "T": "CAM_GETREMOTENAME_ACCEPT",
+    "C": "CAM_GETREMOTENAME_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 17,
+   "name": "CAM_CancelGetRemoteName",
+   "impl": "0xc1094038",
+   "wrapper": "0xc1018f0a",
+   "core": "0xc10954de",
+   "msg": "0x01/0x13",
+   "signals": {
+    "L": "CAM_CancelGetRemoteName",
+    "T": "CAM_CANCELGETREMOTENAME_ACCEPT",
+    "C": "CAM_CANCELGETREMOTENAME_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 18,
+   "name": "CAM_GetRSSI",
+   "impl": "0xc109404c",
+   "wrapper": "0xc1018f12",
+   "core": "0xc1095508",
+   "msg": "0x01/0x14",
+   "signals": {
+    "L": "CAM_GetRSSI",
+    "T": "CAM_GETRSSI_ACCEPT",
+    "C": "CAM_GETRSSI_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 19,
+   "name": "CAM_QuerySDP",
+   "impl": "0xc1094068",
+   "wrapper": "0xc1018f1c",
+   "core": "0xc109553c",
+   "msg": "0x01/0x15",
+   "signals": {
+    "L": "CAM_QuerySDP",
+    "T": "CAM_QUERYSDP_ACCEPT",
+    "C": "CAM_QUERYSDP_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 20,
+   "name": "CAM_CancelQuery",
+   "impl": "0xc1094084",
+   "wrapper": "0xc1018f26",
+   "core": "0xc109556a",
+   "msg": "0x01/0x16",
+   "signals": {
+    "L": "CAM_CancelQuery",
+    "T": "CAM_CANCELQUERY_ACCEPT",
+    "C": "CAM_CANCELQUERY_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 21,
+   "name": "CAM_SaveDDB",
+   "impl": "0xc1094098",
+   "wrapper": "0xc1018f2e",
+   "core": "0xc1095594",
+   "msg": "0x01/0x18",
+   "signals": {
+    "C": "CAM_SAVEDDB_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 22,
+   "name": "CAM_GetDDBPtr",
+   "impl": "0xc104c7a0",
+   "wrapper": "0xc1018f36",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_GetDDBPtr"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 23,
+   "name": "CAM_SetDDB",
+   "impl": "0xc10940ac",
+   "wrapper": "0xc1018f50",
+   "core": "0xc10955be",
+   "msg": "0x01/0x19",
+   "signals": {
+    "L": "CAM_SetDDB",
+    "T": "CAM_SETDDB_ACCEPT",
+    "C": "CAM_SETDDB_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 24,
+   "name": "CAM_QueryDDB",
+   "impl": "0xc10940e2",
+   "wrapper": "0xc1018f60",
+   "core": "0xc10955f4",
+   "msg": "0x01/0x1a",
+   "signals": {
+    "T": "CAM_QUERYDDB_ACCEPT",
+    "C": "CAM_QUERYDDB_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 25,
+   "name": "CAM_EnumDDB",
+   "impl": "0xc1094106",
+   "wrapper": "0xc1018f70",
+   "core": "0xc109562a",
+   "msg": "0x01/0x1b",
+   "signals": {
+    "T": "CAM_ENUMDDB_ACCEPT",
+    "C": "CAM_ENUMDDB_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 26,
+   "name": "CAM_DeleteDDB",
+   "impl": "0xc1094122",
+   "wrapper": "0xc1018f84",
+   "core": "0xc1095660",
+   "msg": "0x01/0x1c",
+   "signals": {
+    "L": "CAM_DeleteDDB",
+    "T": "CAM_DELETEDDB_ACCEPT",
+    "C": "CAM_DELETEDDB_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 27,
+   "name": "CAM_ReqSniff",
+   "impl": "0xc1094136",
+   "wrapper": "0xc1018f8e",
+   "core": "0xc109569c",
+   "msg": "0x01/0x1d",
+   "signals": {
+    "L": "CAM_ReqSniff",
+    "T": "CAM_REQSNIFF_ACCEPT",
+    "C": "CAM_REQSNIFF_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 28,
+   "name": "CAM_ReqUnsniff",
+   "impl": "0xc1094156",
+   "wrapper": "0xc1018f9c",
+   "core": "0xc10956dc",
+   "msg": "0x01/0x1e",
+   "signals": {
+    "L": "CAM_ReqUnsniff",
+    "T": "CAM_REQUNSNIFF_ACCEPT",
+    "C": "CAM_REQUNSNIFF_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 29,
+   "name": "CAM_EnterSleepMode",
+   "impl": "0xc1094172",
+   "wrapper": "0xc1018fa6",
+   "core": "0xc109570a",
+   "msg": "0x01/0x1f",
+   "signals": {
+    "L": "CAM_EnterSleepMode",
+    "T": "CAM_ENTERSLEEPMODE_ACCEPT",
+    "C": "CAM_ENTERSLEEPMODE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 30,
+   "name": "CAM_LeaveSleepMode",
+   "impl": "0xc109419c",
+   "wrapper": "0xc1018fb4",
+   "core": "0xc109573c",
+   "msg": "0x01/0x20",
+   "signals": {
+    "L": "CAM_LeaveSleepMode",
+    "T": "CAM_LEAVESLEEPMODE_ACCEPT",
+    "C": "CAM_LEAVESLEEPMODE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 31,
+   "name": "BtGattDb_SetDatabase",
+   "impl": "0xc103fe60",
+   "wrapper": "0xc1018fbc",
+   "core": null,
+   "msg": null,
+   "signals": {},
+   "conflicts": [],
+   "evidence": "H"
+  },
+  {
+   "cmd": 32,
+   "name": "CAM_GetBtLibVersion",
+   "impl": "0xc104df38",
+   "wrapper": "0xc1018fc8",
+   "core": null,
+   "msg": null,
+   "signals": {},
+   "conflicts": [],
+   "evidence": "H"
+  },
+  {
+   "cmd": 33,
+   "name": "CAM_SppOpen",
+   "impl": "0xc1093344",
+   "wrapper": "0xc1018fd0",
+   "core": "0xc10959f8",
+   "msg": "0x04/0x01",
+   "signals": {
+    "L": "CAM_SppOpen",
+    "T": "CAM_SPPOPEN_ACCEPT",
+    "C": "CAM_SPPOPEN_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 34,
+   "name": "CAM_SppRespond",
+   "impl": "0xc1093376",
+   "wrapper": "0xc1018fe2",
+   "core": "0xc1095a46",
+   "msg": "0x04/0x02",
+   "signals": {
+    "L": "CAM_SppRespond",
+    "T": "CAM_SPPRESPOND_ACCEPT",
+    "C": "CAM_SPPRESPOND_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 35,
+   "name": "CAM_SppClose",
+   "impl": "0xc10933a2",
+   "wrapper": "0xc1018ff4",
+   "core": "0xc1095a78",
+   "msg": "0x04/0x03",
+   "signals": {
+    "L": "CAM_SppClose",
+    "T": "CAM_SPPCLOSE_ACCEPT",
+    "C": "CAM_SPPCLOSE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 36,
+   "name": "CAM_SppRead",
+   "impl": "0xc10933ca",
+   "wrapper": "0xc1019002",
+   "core": "0xc1095aa6",
+   "msg": "0x04/0x04",
+   "signals": {
+    "L": "CAM_SppRead",
+    "T": "CAM_SPPREAD_ACCEPT",
+    "C": "CAM_SPPREAD_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 37,
+   "name": "CAM_SppWrite",
+   "impl": "0xc10933fe",
+   "wrapper": "0xc1019016",
+   "core": "0xc1095ada",
+   "msg": "0x04/0x05",
+   "signals": {
+    "L": "CAM_SppWrite",
+    "T": "CAM_SPPWRITE_ACCEPT",
+    "C": "CAM_SPPWRITE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 38,
+   "name": "CAM_SppModem",
+   "impl": "0xc1093432",
+   "wrapper": "0xc101902a",
+   "core": "0xc1095b1c",
+   "msg": "0x04/0x06",
+   "signals": {
+    "L": "CAM_SppModem",
+    "T": "CAM_SPPMODEM_ACCEPT",
+    "C": "CAM_SPPMODEM_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 39,
+   "name": "CAM_FtpServerOpen",
+   "impl": "0xc10938f0",
+   "wrapper": "0xc101903c",
+   "core": "0xc10948f8",
+   "msg": "0x07/0x01",
+   "signals": {
+    "C": "CAM_FTPSERVEROPEN_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 40,
+   "name": "CAM_FtpServerClose",
+   "impl": "0xc1093904",
+   "wrapper": "0xc1019044",
+   "core": "0xc1094922",
+   "msg": "0x07/0x02",
+   "signals": {
+    "C": "CAM_FTPSERVERCLOSE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 41,
+   "name": "CAM_FtpServerRespond",
+   "impl": "0xc1093918",
+   "wrapper": "0xc101904c",
+   "core": "0xc109494c",
+   "msg": "0x07/0x03",
+   "signals": {
+    "L": "CAM_FtpServerRespond",
+    "C": "CAM_FTPSERVERRESPOND_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 42,
+   "name": "CAM_FtpServerAbort",
+   "impl": "0xc1093930",
+   "wrapper": "0xc1019056",
+   "core": "0xc109497a",
+   "msg": "0x07/0x04",
+   "signals": {
+    "C": "CAM_FTPSERVERABORT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 43,
+   "name": "CAM_FtpConnect",
+   "impl": "0xc1093944",
+   "wrapper": "0xc101905e",
+   "core": "0xc10949a4",
+   "msg": "0x07/0x05",
+   "signals": {
+    "C": "CAM_FTPCONNECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 44,
+   "name": "CAM_FtpDisconnect",
+   "impl": "0xc1093964",
+   "wrapper": "0xc1019068",
+   "core": "0xc10949de",
+   "msg": "0x07/0x06",
+   "signals": {
+    "C": "CAM_FTPDISCONNECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 45,
+   "name": "CAM_FtpSetFolder",
+   "impl": "0xc1093978",
+   "wrapper": "0xc1019070",
+   "core": "0xc1094a08",
+   "msg": "0x07/0x07",
+   "signals": {
+    "L": "CAM_FtpSetFolder",
+    "C": "CAM_FTPSETFOLDER_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 46,
+   "name": "CAM_FtpGetFolderListing",
+   "impl": "0xc10939b6",
+   "wrapper": "0xc101907e",
+   "core": "0xc1094a5e",
+   "msg": "0x07/0x08",
+   "signals": {
+    "C": "CAM_FTPGETFOLDERLISTING_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 47,
+   "name": "CAM_FtpWrite",
+   "impl": "0xc10939ca",
+   "wrapper": "0xc1019086",
+   "core": "0xc1094a88",
+   "msg": "0x07/0x09",
+   "signals": {
+    "L": "CAM_FtpWrite",
+    "C": "CAM_FTPWRITE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 48,
+   "name": "CAM_FtpRead",
+   "impl": "0xc10939f6",
+   "wrapper": "0xc1019096",
+   "core": "0xc1094adc",
+   "msg": "0x07/0x0a",
+   "signals": {
+    "C": "CAM_FTPREAD_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 49,
+   "name": "CAM_FtpPullObject",
+   "impl": "0xc1093a1e",
+   "wrapper": "0xc10190a4",
+   "core": "0xc1094b0e",
+   "msg": "0x07/0x0b",
+   "signals": {
+    "C": "CAM_FTPPULLOBJECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 50,
+   "name": "CAM_FtpPushObject",
+   "impl": "0xc1093a4a",
+   "wrapper": "0xc10190ae",
+   "core": "0xc1094b5e",
+   "msg": "0x07/0x0c",
+   "signals": {
+    "C": "CAM_FTPPUSHOBJECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 51,
+   "name": "CAM_LeInit",
+   "impl": "0xc1093614",
+   "wrapper": "0xc10190bc",
+   "core": "0xc109466e",
+   "msg": "0x0a/0x01",
+   "signals": {
+    "L": "CAM_LeInit",
+    "C": "CAM_LEINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 52,
+   "name": "CAM_LeDeinit",
+   "impl": "0xc109362c",
+   "wrapper": "0xc10190c6",
+   "core": "0xc1094698",
+   "msg": "0x0a/0x02",
+   "signals": {
+    "L": "CAM_LeDeinit",
+    "C": "CAM_LEDEINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 53,
+   "name": "CAM_LeSetRandomAddress",
+   "impl": "0xc1093640",
+   "wrapper": "0xc10190ce",
+   "core": "0xc10946c2",
+   "msg": "0x0a/0x03",
+   "signals": {
+    "L": "CAM_LeSetRandomAddress",
+    "C": "CAM_LESETRANDOMADDRESS_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 54,
+   "name": "CAM_LeGetAdvertTxPower",
+   "impl": "0xc1093660",
+   "wrapper": "0xc10190d8",
+   "core": "0xc10946fc",
+   "msg": "0x0a/0x04",
+   "signals": {
+    "L": "CAM_LeGetAdvertTxPower",
+    "C": "CAM_LEGETADVERTTXPOWER_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 55,
+   "name": "CAM_LeStartScanning",
+   "impl": "0xc1093680",
+   "wrapper": "0xc10190e2",
+   "core": "0xc1094732",
+   "msg": "0x0a/0x05",
+   "signals": {
+    "L": "CAM_LeStartScanning",
+    "C": "CAM_LESTARTSCANNING_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 56,
+   "name": "CAM_LeStopScanning",
+   "impl": "0xc1093694",
+   "wrapper": "0xc10190ea",
+   "core": "0xc109475c",
+   "msg": "0x0a/0x06",
+   "signals": {
+    "L": "CAM_LeStopScanning",
+    "C": "CAM_LESTOPSCANNING_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 57,
+   "name": "CAM_LeSetVendorAdvertisingData",
+   "impl": "0xc10936a8",
+   "wrapper": "0xc10190f2",
+   "core": "0xc1094786",
+   "msg": "0x0a/0x07",
+   "signals": {
+    "L": "CAM_LeSetVendorAdvertisingData",
+    "C": "CAM_LESETVENDORADVERTISINGDATA_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 58,
+   "name": "CAM_LeSetAdvertData",
+   "impl": "0xc10936d6",
+   "wrapper": "0xc1019138",
+   "core": "0xc10947d4",
+   "msg": "0x0a/0x08",
+   "signals": {
+    "C": "CAM_LESETADVERTDATA_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 59,
+   "name": "CAM_LeSetScanRspData",
+   "impl": "0xc1093704",
+   "wrapper": "0xc1019146",
+   "core": "0xc1094820",
+   "msg": "0x0a/0x09",
+   "signals": {
+    "L": "CAM_LeSetScanRspData",
+    "C": "CAM_LESETSCANRSPDATA_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 60,
+   "name": "CAM_LeSetAdvertParms",
+   "impl": "0xc1093732",
+   "wrapper": "0xc1019154",
+   "core": "0xc109486c",
+   "msg": "0x0a/0x0a",
+   "signals": {
+    "L": "CAM_LeSetAdvertParms",
+    "C": "CAM_LESETADVERTPARMS_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 61,
+   "name": "CAM_LeStartAdvertising",
+   "impl": "0xc1093752",
+   "wrapper": "0xc101915e",
+   "core": "0xc10948a4",
+   "msg": "0x0a/0x0b",
+   "signals": {
+    "L": "CAM_LeStartAdvertising",
+    "C": "CAM_LESTARTADVERTISING_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 62,
+   "name": "CAM_LeStopAdvertising",
+   "impl": "0xc1093766",
+   "wrapper": "0xc1019166",
+   "core": "0xc10948ce",
+   "msg": "0x0a/0x0c",
+   "signals": {
+    "L": "CAM_LeStopAdvertising",
+    "C": "CAM_LESTOPADVERTISING_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 63,
+   "name": "CAM_LeExtractUuid",
+   "impl": "0xc109377a",
+   "wrapper": "0xc101916e",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_LeExtractUuid"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 64,
+   "name": "CAM_LeExtractBtDevAddr",
+   "impl": "0xc10937b4",
+   "wrapper": "0xc101917e",
+   "core": null,
+   "msg": null,
+   "signals": {},
+   "conflicts": [],
+   "evidence": "H"
+  },
+  {
+   "cmd": 65,
+   "name": "CAM_LeExtractDeviceName",
+   "impl": "0xc10937e0",
+   "wrapper": "0xc101918c",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_LeExtractDeviceName"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 66,
+   "name": "CAM_GattcConnect",
+   "impl": "0xc1093a7a",
+   "wrapper": "0xc101919c",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_GattcConnect"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 67,
+   "name": "CAM_GattcDisconnect",
+   "impl": "0xc1093aa6",
+   "wrapper": "0xc10191ae",
+   "core": "0xc1094c04",
+   "msg": "0x0d/0x02",
+   "signals": {
+    "L": "CAM_GattcDisconnect",
+    "C": "CAM_GATTCDISCONNECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 68,
+   "name": "CAM_GattcDiscoverService",
+   "impl": "0xc1093aca",
+   "wrapper": "0xc10191bc",
+   "core": "0xc1094c32",
+   "msg": "0x0d/0x03",
+   "signals": {
+    "L": "CAM_GattcDiscoverService",
+    "C": "CAM_GATTCDISCOVERSERVICE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 69,
+   "name": "CAM_GattcDiscoverCharacteristic",
+   "impl": "0xc1093b08",
+   "wrapper": "0xc10191d0",
+   "core": "0xc1094c74",
+   "msg": "0x0d/0x04",
+   "signals": {
+    "L": "CAM_GattcDiscoverCharacteristic",
+    "C": "CAM_GATTCDISCOVERCHARACTERISTIC_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 70,
+   "name": "CAM_GattcReadCharacteristicValue",
+   "impl": "0xc1093b4e",
+   "wrapper": "0xc10191e6",
+   "core": "0xc1094cc6",
+   "msg": "0x0d/0x05",
+   "signals": {
+    "L": "CAM_GattcReadCharacteristicValue",
+    "C": "CAM_GATTCREADCHARACTERISTICVALUE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 71,
+   "name": "CAM_GattcWriteCharacteristicValue",
+   "impl": "0xc1093b7a",
+   "wrapper": "0xc10191f8",
+   "core": "0xc1094d02",
+   "msg": "0x0d/0x06",
+   "signals": {
+    "L": "CAM_GattcWriteCharacteristicValue",
+    "C": "CAM_GATTCWRITECHARACTERISTICVALUE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 72,
+   "name": "CAM_GattcSetNotify",
+   "impl": "0xc1093bb2",
+   "wrapper": "0xc1019212",
+   "core": "0xc1094d6a",
+   "msg": "0x0d/0x07",
+   "signals": {
+    "L": "CAM_GattcSetNotify",
+    "C": "CAM_GATTC_SETNOTIFY_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 73,
+   "name": "CAM_GattsRegister",
+   "impl": "0xc1093be2",
+   "wrapper": "0xc1019226",
+   "core": "0xc1094daa",
+   "msg": "0x0f/0x01",
+   "signals": {
+    "L": "CAM_GattsRegister",
+    "C": "CAM_GATTSREGISTER_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 74,
+   "name": "CAM_GattsUnregister",
+   "impl": "0xc1093c06",
+   "wrapper": "0xc1019234",
+   "core": "0xc1094dd8",
+   "msg": "0x0f/0x02",
+   "signals": {
+    "L": "CAM_GattsUnregister",
+    "C": "CAM_GATTSUNREGISTER_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 75,
+   "name": "CAM_GattsInitService",
+   "impl": "0xc1093c2a",
+   "wrapper": "0xc1019242",
+   "core": "0xc1094e06",
+   "msg": "0x0f/0x03",
+   "signals": {
+    "L": "CAM_GattsInitService",
+    "C": "CAM_GATTSINITSERVICE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 76,
+   "name": "CAM_GattsAddCharacteristic",
+   "impl": "0xc1093c62",
+   "wrapper": "0xc101925c",
+   "core": "0xc1094e7c",
+   "msg": "0x0f/0x04",
+   "signals": {
+    "L": "CAM_GattsAddCharacteristic",
+    "C": "CAM_GATTSADDCHARACTERISTIC_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 77,
+   "name": "CAM_GattsDisconnect",
+   "impl": "0xc1093c96",
+   "wrapper": "0xc1019274",
+   "core": "0xc1094e4e",
+   "msg": "0x0f/0x06",
+   "signals": {
+    "L": "CAM_GattsDisconnect",
+    "C": "CAM_GATTSDISCONNECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 78,
+   "name": "CAM_GattsReadCharacteristicResponse",
+   "impl": "0xc1093cba",
+   "wrapper": "0xc1019282",
+   "core": "0xc1094f4e",
+   "msg": "0x0f/0x05",
+   "signals": {
+    "L": "CAM_GattsReadCharacteristicResponse",
+    "C": "CAM_GATTSREADCHARACTERISTICRESPONSE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 79,
+   "name": "CAM_GattsWriteCharacteristicResponse",
+   "impl": "0xc1093cfc",
+   "wrapper": "0xc10192a0",
+   "core": "0xc1094fb0",
+   "msg": "0x0f/0x07",
+   "signals": {
+    "L": "CAM_GattsWriteCharacteristicResponse",
+    "C": "CAM_GATTS_WRITECHARACTERISTICRESPONSE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 80,
+   "name": "CAM_GattsNotifyCharacteristic",
+   "impl": "0xc1093d2c",
+   "wrapper": "0xc10192b4",
+   "core": "0xc1094fe6",
+   "msg": "0x0f/0x08",
+   "signals": {
+    "L": "CAM_GattsNotifyCharacteristic",
+    "C": "CAM_GATTSNOTIFYCHARACTERISTIC_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 81,
+   "name": "CAM_GattsIndicateCharacteristic",
+   "impl": "0xc1093d64",
+   "wrapper": "0xc10192ce",
+   "core": "0xc1095044",
+   "msg": "0x0f/0x09",
+   "signals": {
+    "L": "CAM_GattsIndicateCharacteristic",
+    "C": "CAM_GATTSINDICATECHARACTERISTIC_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 82,
+   "name": "CAM_GattsSetDeviceInfoService",
+   "impl": "0xc1093d9c",
+   "wrapper": "0xc10192e8",
+   "core": "0xc10950a2",
+   "msg": "0x0f/0x0a",
+   "signals": {
+    "L": "CAM_GattsSetDeviceInfoService",
+    "C": "CAM_GATTSSETDEVICEINFOSERVICE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 83,
+   "name": "CAM_iAPConfig",
+   "impl": "0xc104cf58",
+   "wrapper": "0xc10192f2",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPConfig"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 84,
+   "name": "CAM_iAPInfo",
+   "impl": "0xc104cf96",
+   "wrapper": "0xc10192fc",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPInfo"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 85,
+   "name": "CAM_iAPOpen",
+   "impl": "0xc104d04e",
+   "wrapper": "0xc1019306",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPOpen"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 86,
+   "name": "CAM_iAPClose",
+   "impl": "0xc104bda2",
+   "wrapper": "0xc1019310",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPClose"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 87,
+   "name": "CAM_iAPRead",
+   "impl": "0xc104d17c",
+   "wrapper": "0xc1019318",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPRead"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 88,
+   "name": "CAM_iAPWrite",
+   "impl": "0xc104d1d0",
+   "wrapper": "0xc1019326",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPWrite"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 89,
+   "name": "CAM_iAPTest",
+   "impl": "0xc104d224",
+   "wrapper": "0xc1019334",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPTest"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 90,
+   "name": "CAM_iAPRequestAppLaunch",
+   "impl": "0xc104d280",
+   "wrapper": "0xc101933c",
+   "core": null,
+   "msg": null,
+   "signals": {
+    "L": "CAM_iAPRequestAppLaunch"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 91,
+   "name": "CAM_WifiInit",
+   "impl": "0xc10941bc",
+   "wrapper": "0xc101934a",
+   "core": "0xc1095784",
+   "msg": "0x19/0x01",
+   "signals": {
+    "C": "CAM_WIFIINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 92,
+   "name": "CAM_WifiDeinit",
+   "impl": "0xc10941e8",
+   "wrapper": "0xc1019354",
+   "core": "0xc10957aa",
+   "msg": "0x19/0x02",
+   "signals": {
+    "C": "CAM_WIFIDEINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 93,
+   "name": "CAM_WifiSoftApStart",
+   "impl": "0xc109421c",
+   "wrapper": "0xc101935c",
+   "core": "0xc10957cc",
+   "msg": "0x19/0x03",
+   "signals": {
+    "C": "CAM_WIFISOFTAPSTART_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 94,
+   "name": "CAM_WifiSoftApStop",
+   "impl": "0xc1094254",
+   "wrapper": "0xc1019374",
+   "core": "0xc10957f2",
+   "msg": "0x19/0x04",
+   "signals": {
+    "C": "CAM_WIFISOFTAPSTOP_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 95,
+   "name": "CAM_WifiSoftApDeauth",
+   "impl": "0xc1094274",
+   "wrapper": "0xc101937c",
+   "core": "0xc1095814",
+   "msg": "0x19/0x05",
+   "signals": {
+    "C": "CAM_WIFISOFTAPDEAUTH_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 96,
+   "name": "CAM_WifiPrintLog",
+   "impl": "0xc10942c8",
+   "wrapper": "0xc1019384",
+   "core": "0xc1095870",
+   "msg": "0x19/0x07",
+   "signals": {
+    "C": "CAM_WIFIPRINTLOG_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 97,
+   "name": "CAM_WifiGetStatus",
+   "impl": "0xc10942fc",
+   "wrapper": "0xc1019396",
+   "core": "0xc1095892",
+   "msg": "0x19/0x08",
+   "signals": {
+    "C": "CAM_WIFIGETSTATUS_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 98,
+   "name": "CAM_WifiGetVersion",
+   "impl": "0xc1094338",
+   "wrapper": "0xc10193ca",
+   "core": "0xc10958b8",
+   "msg": "0x19/0x09",
+   "signals": {
+    "C": "CAM_WIFIGETVERSION_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 99,
+   "name": "CAM_WifiGetMac",
+   "impl": "0xc109437c",
+   "wrapper": "0xc10193d8",
+   "core": "0xc10958e2",
+   "msg": "0x19/0x0a",
+   "signals": {
+    "C": "CAM_WIFIGETMAC_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 100,
+   "name": "CAM_WifiSetCountryCode",
+   "impl": "0xc10943b8",
+   "wrapper": "0xc10193e2",
+   "core": "0xc1095908",
+   "msg": "0x19/0x0b",
+   "signals": {
+    "C": "CAM_WIFISETCOUNTRYCODE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 101,
+   "name": "CAM_WifiGetChannelList",
+   "impl": "0xc10943f2",
+   "wrapper": "0xc10193f0",
+   "core": "0xc109593e",
+   "msg": "0x19/0x0c",
+   "signals": {
+    "C": "CAM_WIFIGETCHANNELLIST_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 102,
+   "name": "CAM_WifiScan",
+   "impl": "0xc109442e",
+   "wrapper": "0xc10193fa",
+   "core": "0xc1095964",
+   "msg": "0x19/0x0d",
+   "signals": {
+    "C": "CAM_WIFISCAN_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 103,
+   "name": "CAM_WifiConnect",
+   "impl": "0xc1094474",
+   "wrapper": "0xc1019404",
+   "core": "0xc109598a",
+   "msg": "0x19/0x0e",
+   "signals": {
+    "C": "CAM_WIFICONNECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 104,
+   "name": "CAM_WifiDisconnect",
+   "impl": "0xc10944ae",
+   "wrapper": "0xc101940e",
+   "core": "0xc10959b0",
+   "msg": "0x19/0x0f",
+   "signals": {
+    "C": "CAM_WIFIDISCONNECT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 105,
+   "name": "CAM_WifiNetifUp",
+   "impl": "0xc10944d6",
+   "wrapper": "0xc1019416",
+   "core": "0xc10959d2",
+   "msg": "0x19/0x10",
+   "signals": {
+    "C": "CAM_WIFINETIFUP_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 106,
+   "name": "CAM_WpsRegInit",
+   "impl": "0xc1093478",
+   "wrapper": "0xc1019420",
+   "core": "0xc109451c",
+   "msg": "0x1c/0x01",
+   "signals": {
+    "C": "CAM_WPSREGINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 107,
+   "name": "CAM_WpsRegDeinit",
+   "impl": "0xc10934a4",
+   "wrapper": "0xc101942a",
+   "core": "0xc1094542",
+   "msg": "0x1c/0x02",
+   "signals": {
+    "C": "CAM_WPSREGDEINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 108,
+   "name": "CAM_WpsRegStart",
+   "impl": "0xc10934cc",
+   "wrapper": "0xc1019432",
+   "core": "0xc1094564",
+   "msg": "0x1c/0x03",
+   "signals": {
+    "C": "CAM_WPSREGSTART_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 109,
+   "name": "CAM_WpsRegCancel",
+   "impl": "0xc1093504",
+   "wrapper": "0xc1019440",
+   "core": "0xc109458e",
+   "msg": "0x1c/0x04",
+   "signals": {
+    "C": "CAM_WPSREGCANCEL_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 110,
+   "name": "CAM_WpsEnlInit",
+   "impl": "0xc1093520",
+   "wrapper": "0xc1019448",
+   "core": "0xc10945b0",
+   "msg": "0x1c/0x05",
+   "signals": {
+    "C": "CAM_WPSENLINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 111,
+   "name": "CAM_WpsEnlDeinit",
+   "impl": "0xc1093550",
+   "wrapper": "0xc1019452",
+   "core": "0xc10945d6",
+   "msg": "0x1c/0x06",
+   "signals": {
+    "C": "CAM_WPSENLDEINIT_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 112,
+   "name": "CAM_WpsEnlStart",
+   "impl": "0xc1093578",
+   "wrapper": "0xc101945a",
+   "core": "0xc10945f8",
+   "msg": "0x1c/0x07",
+   "signals": {
+    "C": "CAM_WPSENLSTART_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 113,
+   "name": "CAM_WpsEnlCancel",
+   "impl": "0xc10935ac",
+   "wrapper": "0xc1019468",
+   "core": "0xc1094622",
+   "msg": "0x1c/0x08",
+   "signals": {
+    "C": "CAM_WPSENLCANCEL_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  },
+  {
+   "cmd": 114,
+   "name": "CAM_WpsEnlCreatePinCode",
+   "impl": "0xc10935ce",
+   "wrapper": "0xc1019470",
+   "core": "0xc1094644",
+   "msg": "0x1c/0x09",
+   "signals": {
+    "C": "CAM_WPSENLCREATEPINCODE_ACCEPT"
+   },
+   "conflicts": [],
+   "evidence": "S"
+  }
+ ],
+ "main_wrappers": {
+  "0x1030bf3a": 0,
+  "0x1030bf68": 1,
+  "0x1030bf7c": 2,
+  "0x1030bf98": 3,
+  "0x1030bfac": 4,
+  "0x1030bfce": 5,
+  "0x1030bfea": 6,
+  "0x1030bffe": 7,
+  "0x1030c012": 8,
+  "0x1030c026": 9,
+  "0x1030c03a": 10,
+  "0x1030c062": 11,
+  "0x1030c076": 12,
+  "0x1030c098": 13,
+  "0x1030c0b8": 14,
+  "0x1030c0cc": 15,
+  "0x1030c0e0": 16,
+  "0x1030c0fc": 17,
+  "0x1030c110": 18,
+  "0x1030c12c": 19,
+  "0x1030c148": 20,
+  "0x1030c15c": 21,
+  "0x1030c170": 22,
+  "0x1030c1a2": 23,
+  "0x1030c1ca": 24,
+  "0x1030c1fa": 25,
+  "0x1030c21c": 26,
+  "0x1030c23a": 27,
+  "0x1030c260": 28,
+  "0x1030c27c": 29,
+  "0x1030c290": 30,
+  "0x1030c2a4": 31,
+  "0x1030c2b8": 32,
+  "0x1030c2e4": 33,
+  "0x1030c306": 34,
+  "0x1030c31a": 35,
+  "0x1030c32e": 36,
+  "0x1030c350": 37,
+  "0x1030c372": 38,
+  "0x1030c386": 39,
+  "0x1030c39a": 40,
+  "0x1030c3ae": 41,
+  "0x1030c3c2": 42,
+  "0x1030c3d6": 43,
+  "0x1030c3f2": 44,
+  "0x1030c406": 45,
+  "0x1030c42c": 46,
+  "0x1030c440": 47,
+  "0x1030c45e": 48,
+  "0x1030c47a": 49,
+  "0x1030c49c": 50,
+  "0x1030c4c0": 51,
+  "0x1030c4d4": 52,
+  "0x1030c4e8": 53,
+  "0x1030c504": 54,
+  "0x1030c520": 55,
+  "0x1030c534": 56,
+  "0x1030c548": 57,
+  "0x1030c56a": 58,
+  "0x1030c586": 59,
+  "0x1030c5a2": 60,
+  "0x1030c5be": 61,
+  "0x1030c5d2": 62,
+  "0x1030c5e6": 63,
+  "0x1030c606": 64,
+  "0x1030c626": 65,
+  "0x1030c656": 66,
+  "0x1030c676": 67,
+  "0x1030c68a": 68,
+  "0x1030c6aa": 69,
+  "0x1030c6d4": 70,
+  "0x1030c6f4": 71,
+  "0x1030c71e": 72,
+  "0x1030c740": 73,
+  "0x1030c754": 74,
+  "0x1030c768": 75,
+  "0x1030c788": 76,
+  "0x1030c7aa": 77,
+  "0x1030c7be": 78,
+  "0x1030c7f0": 79,
+  "0x1030c812": 80,
+  "0x1030c83c": 81,
+  "0x1030c866": 82,
+  "0x1030c884": 83,
+  "0x1030c8a0": 84,
+  "0x1030c8be": 85,
+  "0x1030c8da": 86,
+  "0x1030c8ee": 87,
+  "0x1030c90a": 88,
+  "0x1030c926": 89,
+  "0x1030c93a": 90,
+  "0x1030c95e": 91,
+  "0x1030c974": 92,
+  "0x1030c98a": 93,
+  "0x1030c9a8": 94,
+  "0x1030c9be": 95,
+  "0x1030c9d4": 96,
+  "0x1030c9ea": 97,
+  "0x1030ca26": 98,
+  "0x1030ca44": 99,
+  "0x1030ca62": 100,
+  "0x1030ca88": 101,
+  "0x1030caa6": 102,
+  "0x1030cac4": 103,
+  "0x1030cae2": 104,
+  "0x1030caf8": 105,
+  "0x1030cb16": 106,
+  "0x1030cb34": 107,
+  "0x1030cb4a": 108,
+  "0x1030cb72": 109,
+  "0x1030cb88": 110,
+  "0x1030cba6": 111,
+  "0x1030cbbc": 112,
+  "0x1030cbe4": 113,
+  "0x1030cbfa": 114
+ }
+}

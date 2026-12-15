@@ -1,0 +1,25 @@
+{
+  "image": "EG-RECON-V2.BIN",
+  "built_from": "third_party/tkernel_2 (T-License) + firmware/kernel port z50a15 + firmware/image/{start_v2.S,selftest.c,kernel_main.c}",
+  "origin": "source-only; stock EG bytes were NOT used",
+  "code_size": 85104,
+  "padding": "0xFF erased-flash fill to EG flash partition size (loader contract)",
+  "entry": "0x10020000",
+  "load_address": "0x10020000",
+  "size": 31404090,
+  "sha256": "33d9905f4fd184518eda030915a9c9b9c8699fe3d0573e3b5e314b90c718aaae",
+  "symbols": {
+    "_vector_start": "0x10020000",
+    "init_task": "0x100349b8",
+    "kernel_main_task": "0x10033dc8",
+    "kernel_results": "0xc1802240",
+    "recon_checkpoint": "0x10033c74",
+    "recon_results": "0xc1801c80",
+    "t_kernel_main": "0x10020260",
+    "vectors_start": "0x10020020"
+  },
+  "checkpoint": "0x10033c74",
+  "results_symbol": "recon_results",
+  "kernel_results_symbol": "kernel_results",
+  "toolchain": "15.2.1"
+}

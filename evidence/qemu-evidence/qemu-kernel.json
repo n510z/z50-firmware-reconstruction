@@ -1,0 +1,219 @@
+{
+  "image": "EG-RECON-V2.BIN",
+  "checkpoint": "0x10033c74",
+  "stop_packet": "T05thread:01;",
+  "pc": "0x10033c74",
+  "checkpoint_reached": true,
+  "selftest": {
+    "magic": "0x5245434f",
+    "count": 19,
+    "passed": 19,
+    "failed": 0,
+    "items": [
+      {
+        "id": 19,
+        "ok": false,
+        "expect": 1,
+        "got": 1
+      },
+      {
+        "id": 0,
+        "ok": false,
+        "expect": 2,
+        "got": 1
+      },
+      {
+        "id": 3246398992,
+        "ok": true,
+        "expect": 3,
+        "got": 1
+      },
+      {
+        "id": 0,
+        "ok": false,
+        "expect": 4,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": false,
+        "expect": 5,
+        "got": 1
+      },
+      {
+        "id": 0,
+        "ok": false,
+        "expect": 6,
+        "got": 1
+      },
+      {
+        "id": 13608000,
+        "ok": true,
+        "expect": 7,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": false,
+        "expect": 8,
+        "got": 1
+      },
+      {
+        "id": 0,
+        "ok": true,
+        "expect": 9,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": false,
+        "expect": 10,
+        "got": 1
+      },
+      {
+        "id": 1885434736,
+        "ok": true,
+        "expect": 11,
+        "got": 1
+      },
+      {
+        "id": 1734438241,
+        "ok": true,
+        "expect": 12,
+        "got": 1
+      },
+      {
+        "id": 160,
+        "ok": true,
+        "expect": 13,
+        "got": 1
+      },
+      {
+        "id": 0,
+        "ok": false,
+        "expect": 14,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": false,
+        "expect": 15,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 16,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": false,
+        "expect": 17,
+        "got": 1
+      },
+      {
+        "id": 6,
+        "ok": true,
+        "expect": 18,
+        "got": 1
+      },
+      {
+        "id": 4,
+        "ok": true,
+        "expect": 19,
+        "got": 1
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "kernel": {
+    "magic": "0x4b524e31",
+    "count": 13,
+    "passed": 13,
+    "failed": 0,
+    "items": [
+      {
+        "id": 13,
+        "ok": false,
+        "expect": 1,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 2,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 3,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 4,
+        "got": 1
+      },
+      {
+        "id": 0,
+        "ok": false,
+        "expect": 5,
+        "got": 1
+      },
+      {
+        "id": 2,
+        "ok": true,
+        "expect": 6,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 7,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 8,
+        "got": 1
+      },
+      {
+        "id": 16,
+        "ok": true,
+        "expect": 9,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 10,
+        "got": 1
+      },
+      {
+        "id": 0,
+        "ok": false,
+        "expect": 11,
+        "got": 1
+      },
+      {
+        "id": 1,
+        "ok": true,
+        "expect": 12,
+        "got": 1
+      },
+      {
+        "id": 16,
+        "ok": true,
+        "expect": 13,
+        "got": 1
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "verdict": "PASS",
+  "elapsed_seconds": 1.391
+}

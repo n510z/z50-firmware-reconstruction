@@ -1,0 +1,128 @@
+{
+  "mode": "selftest",
+  "checkpoint_reached": true,
+  "pc": "0x1002084c",
+  "results": {
+    "magic": 1380270927,
+    "count": 19,
+    "passed": 19,
+    "failed": 0,
+    "items": [
+      {
+        "id": 1,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 2,
+        "ok": 1,
+        "expect": 3246391696,
+        "got": 3246391696
+      },
+      {
+        "id": 3,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 4,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 5,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 6,
+        "ok": 1,
+        "expect": 13608000,
+        "got": 13608000
+      },
+      {
+        "id": 7,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 8,
+        "ok": 1,
+        "expect": 0,
+        "got": 4294967295
+      },
+      {
+        "id": 9,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 10,
+        "ok": 1,
+        "expect": 1885434736,
+        "got": 1885434736
+      },
+      {
+        "id": 11,
+        "ok": 1,
+        "expect": 1734438241,
+        "got": 1734438241
+      },
+      {
+        "id": 12,
+        "ok": 1,
+        "expect": 160,
+        "got": 160
+      },
+      {
+        "id": 13,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 14,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 15,
+        "ok": 1,
+        "expect": 1,
+        "got": 1
+      },
+      {
+        "id": 16,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 17,
+        "ok": 1,
+        "expect": 6,
+        "got": 6
+      },
+      {
+        "id": 18,
+        "ok": 1,
+        "expect": 4,
+        "got": 4
+      },
+      {
+        "id": 19,
+        "ok": 1,
+        "expect": 992,
+        "got": 992
+      }
+    ]
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,28 @@
+type_seed.json: 2772 entries (2692 func, 80 data/reg), 57 СЃРёРіРЅР°С‚СѓСЂ tk_*, 6 structures, 1 ARM entries -> %USERPROFILE%\Desktop\firewere\build\type_seed.json
+проект без полного сида — пересоздаём
+>> E:\new\tools\ghidra-server\Z50TypeSeed.java %USERPROFILE%\Desktop\firewere\build\type_seed.json -scriptPath E:\new\tools\ghidra-server -scriptPath E:\new\tools\ghidra-server
+    Disassemble Entry Points                   0.460 secs
+    Embedded Media                             1.495 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.201 secs
+    Function Start Pre Search                  0.447 secs
+    Function Start Search                      5.548 secs
+    Function Start Search After Code           7.410 secs
+    Function Start Search After Data           0.222 secs
+    Function Start Search delayed - One Time   1.515 secs
+    Non-Returning Functions - Discovered      28.240 secs
+    Reference                                 24.897 secs
+    Shared Return Calls                        4.888 secs
+    Source Language Support                    0.006 secs
+    Stack                                    113.670 secs
+    Subroutine References                     13.574 secs
+    Subroutine References - One Time           0.072 secs
+    Variadic Function Signature Override       5.542 secs
+-----------------------------------------------------
+     Total Time   616 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///%USERPROFILE%/Desktop/emulator/firmware/extracted/z50-eg-stock.bin (HeadlessAnalyzer)  
+INFO  /z50-eg-stock.bin: file created (admin) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /z50-eg-stock.bin (z50typed:/z50-eg-stock.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

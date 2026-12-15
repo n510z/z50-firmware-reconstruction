@@ -1,0 +1,25 @@
+{
+  "ok": 463,
+  "bad": 37,
+  "classes": {
+    "invalid type argument of unary '*' (have 'undefine": 11,
+    "expected identifier or '(' before ')' token": 1,
+    "invalid use of array": 5,
+    "expected ')' before '==' token": 1,
+    "undeclared": 11,
+    "incompatible type": 1,
+    "aggregate value used where an integer was expected": 1,
+    "conflicting types": 2,
+    "expected expression": 4
+  },
+  "undeclared": {
+    "sensor_req_ctx": 3,
+    "uRam0000006b": 2,
+    "register0x00000054": 2,
+    "switchD_11aa3fe6": 1,
+    "_local_30": 1,
+    "UndefinedInstruction": 1,
+    "PTR_LAB_102fbc76_1_c1816ce0": 1
+  },
+  "members": {}
+}

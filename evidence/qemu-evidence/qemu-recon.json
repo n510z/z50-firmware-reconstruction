@@ -1,0 +1,187 @@
+{
+  "command": [
+    "-M",
+    "nikon-z50-display",
+    "-smp",
+    "2",
+    "-accel",
+    "tcg,thread=single",
+    "-display",
+    "none",
+    "-serial",
+    "none",
+    "-monitor",
+    "none",
+    "-chardev",
+    "stdio,id=z50uart",
+    "-bios",
+    "\\\\vmware-host\\Shared Folders\\proshivka\\firewere\\build\\EG-RECON.BIN",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=0",
+    "-device",
+    "loader,addr=0x10020000,cpu-num=1",
+    "-gdb",
+    "tcp:127.0.0.1:65267",
+    "-S",
+    "-icount",
+    "shift=6,align=off,sleep=off",
+    "-d",
+    "guest_errors"
+  ],
+  "firmware": {
+    "image": "EG-RECON.BIN",
+    "built_from": "firmware/image/start.S + firmware/image/selftest.c (+ firmware/src/lib/mem.c)",
+    "origin": "source-only; stock EG bytes were NOT used",
+    "code_size": 3440,
+    "padding": "0xFF erased-flash fill to EG flash partition size (loader contract)",
+    "entry": "0x10020000",
+    "load_address": "0x10020000",
+    "size": 31404090,
+    "sha256": "14c370c6175eef121873424c641c5b9a984395dae3262c3a8af6d96e06b003dd",
+    "symbols": {
+      "_vector_start": "0x10020000",
+      "imp_tiles_compute": "0x10020854",
+      "memcpy": "0x100200c8",
+      "memset": "0x10020218",
+      "recon_checkpoint": "0x1002084c",
+      "recon_results": "0xc1800000",
+      "resizer_stage_t1_select": "0x10020c78",
+      "resizer_stage_t2_select": "0x10020cf0",
+      "sensor_request_type_build": "0x10020b70",
+      "stage_dims_prepare": "0x100209d0"
+    },
+    "checkpoint": "0x1002084c",
+    "results_symbol": "recon_results",
+    "toolchain": "15.2.1"
+  },
+  "checkpoint": "0x1002084c",
+  "initial_stop": "T05thread:01;",
+  "stop_packet": "T05thread:01;",
+  "pc": "0x1002084c",
+  "checkpoint_reached": true,
+  "results": {
+    "magic": "0x5245434f",
+    "count": 19,
+    "passed": 19,
+    "failed": 0,
+    "items": [
+      {
+        "id": 1,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 2,
+        "ok": 1,
+        "expect": 3246391696,
+        "got": 3246391696
+      },
+      {
+        "id": 3,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 4,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 5,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 6,
+        "ok": 1,
+        "expect": 13608000,
+        "got": 13608000
+      },
+      {
+        "id": 7,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 8,
+        "ok": 1,
+        "expect": 0,
+        "got": 4294967295
+      },
+      {
+        "id": 9,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 10,
+        "ok": 1,
+        "expect": 1885434736,
+        "got": 1885434736
+      },
+      {
+        "id": 11,
+        "ok": 1,
+        "expect": 1734438241,
+        "got": 1734438241
+      },
+      {
+        "id": 12,
+        "ok": 1,
+        "expect": 160,
+        "got": 160
+      },
+      {
+        "id": 13,
+        "ok": 1,
+        "expect": 0,
+        "got": 0
+      },
+      {
+        "id": 14,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 15,
+        "ok": 1,
+        "expect": 1,
+        "got": 1
+      },
+      {
+        "id": 16,
+        "ok": 1,
+        "expect": 1,
+        "got": 0
+      },
+      {
+        "id": 17,
+        "ok": 1,
+        "expect": 6,
+        "got": 6
+      },
+      {
+        "id": 18,
+        "ok": 1,
+        "expect": 4,
+        "got": 4
+      },
+      {
+        "id": 19,
+        "ok": 1,
+        "expect": 992,
+        "got": 992
+      }
+    ]
+  },
+  "verdict": "PASS",
+  "host_terminated_after_probe": true,
+  "elapsed_seconds": 0.875
+}

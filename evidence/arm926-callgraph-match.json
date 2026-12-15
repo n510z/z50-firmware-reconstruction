@@ -1,0 +1,86 @@
+[
+ {
+  "addr": "0xc10f453c",
+  "name": "findStreamProfile",
+  "module": "arm926/test/wfa_dut",
+  "source": "wfa-dut/lib/wfa_tg.c:findStreamProfile",
+  "why": "вызываемый #2 из wfaSendBitrateData"
+ },
+ {
+  "addr": "0xc10f4554",
+  "name": "findTGProfile",
+  "module": "arm926/test/wfa_dut",
+  "source": "wfa-dut/lib/wfa_tg.c:findTGProfile",
+  "why": "вызываемый #1 из wfaSendBitrateData"
+ },
+ {
+  "addr": "0xc10f544c",
+  "name": "wfaSleepMilsec",
+  "module": "arm926/test/wfa_dut",
+  "source": "wfa-dut/lib/wfa_tg.c:wfaSleepMilsec",
+  "why": "вызываемый #5 из wfaSendBitrateData"
+ },
+ {
+  "addr": "0xc10f5acc",
+  "name": "wfaTrafficSendTo",
+  "module": "arm926/test/wfa_dut",
+  "source": "wfa-dut/lib/wfa_sock.c:wfaTrafficSendTo",
+  "why": "вызываемый #4 из wfaSendBitrateData"
+ },
+ {
+  "addr": "0xc10f5c3c",
+  "name": "wfa_itime_diff",
+  "module": "arm926/test/wfa_dut",
+  "source": "wfa-dut/lib/wfa_miscs.c:wfa_itime_diff",
+  "why": "вызываемый #6 из wfaSendBitrateData"
+ },
+ {
+  "addr": "0xc10f5c68",
+  "name": "int2BuffBigEndian",
+  "module": "arm926/test/wfa_dut",
+  "source": "wfa-dut/lib/wfa_miscs.c:int2BuffBigEndian",
+  "why": "вызываемый #3 из wfaSendBitrateData"
+ },
+ {
+  "addr": "0xc10f6338",
+  "name": "wfaEncodeTLV",
+  "module": "arm926/test/wfa_dut",
+  "source": "wfa-dut/lib/wfa_tlv.c:wfaEncodeTLV",
+  "why": "вызываемый #7 из wfaSendBitrateData"
+ },
+ {
+  "addr": "0xc10fb350",
+  "name": "Listener_McastJoin",
+  "module": "arm926/test/iperf",
+  "source": "iperf-2.0.2/src/Listener.cpp:Listener::McastJoin",
+  "why": "единственный вызывающий SockAddr_get_in_addr"
+ },
+ {
+  "addr": "0xc10fc394",
+  "name": "PrintMSS",
+  "module": "arm926/test/iperf",
+  "source": "iperf-2.0.2/src/Reporter.c:PrintMSS",
+  "why": "вызываемый #1 из reporter_print"
+ },
+ {
+  "addr": "0xc10fd138",
+  "name": "byte_snprintf",
+  "module": "arm926/test/iperf",
+  "source": "iperf-2.0.2/src/stdio.c:byte_snprintf",
+  "why": "вызываемый #1 из reporter_printstats"
+ },
+ {
+  "addr": "0xc10fe868",
+  "name": "wfaStopPing",
+  "module": "arm926/test/wfa_dut_sta",
+  "source": "wfa-dut/lib/wfa_cs.c:wfaStopPing",
+  "why": "вызываемый #2 из wfaTGStopPing"
+ },
+ {
+  "addr": "0xc10fffd2",
+  "name": "getsock_tcp_mss",
+  "module": "arm926/test/iperf",
+  "source": "iperf-2.0.2/src/sockets.c:getsock_tcp_mss",
+  "why": "вызываемый #1 из PrintMSS"
+ }
+]

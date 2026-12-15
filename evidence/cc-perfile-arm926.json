@@ -1,0 +1,65 @@
+{
+"firmware\\auto-arm926\\arm926\\bt\\aic_cam_api\\c102d0ec_FUN_c102d0ec.c": [
+"subscripted value is pointer to function"
+],
+"firmware\\auto-arm926\\arm926\\bt\\me_amp\\c107f74c_FUN_c107f74c.c": [
+"invalid type argument of unary '*' (have 'undefined4' {aka '"
+],
+"firmware\\auto-arm926\\arm926\\bt\\rfcomm\\c108720c_FUN_c108720c.c": [
+"invalid operands to binary * (have 'undefined4 (*)(int,  in"
+],
+"firmware\\auto-arm926\\arm926\\bt\\rfcomm\\c1087ec8_default.c": [
+"conflicting types for '_default'; have 'void(void)'"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011ca0_FUN_c1011ca0.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011ea4_FUN_c1011ea4.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011ed8_FUN_c1011ed8.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011f10_FUN_c1011f10.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011f1c_FUN_c1011f1c.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011f2c_FUN_c1011f2c.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011f30_FUN_c1011f30.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011f94_FUN_c1011f94.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011fa8_FUN_c1011fa8.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1011ff4_FUN_c1011ff4.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1012030_FUN_c1012030.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1012054_FUN_c1012054.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1012a28_FUN_c1012a28.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1012a40_FUN_c1012a40.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\drv\\SdDriver\\c1013366_FUN_c1013366.c": [
+"invalid operands to binary"
+],
+"firmware\\auto-arm926\\arm926\\lib\\libc\\c1100b1c_FUN_c1100b1c.c": [
+"subscripted value is neither array nor pointer nor vector"
+],
+"firmware\\auto-arm926\\arm926\\wlan\\wlanapi\\c10c16e2_FUN_c10c16e2.c": [
+"subscripted value is pointer to function"
+]
+}

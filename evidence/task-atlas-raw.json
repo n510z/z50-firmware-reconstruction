@@ -1,0 +1,308 @@
+[
+ {
+  "entry": "0x102f9874",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102f98ec",
+  "creator_mod": "boot",
+  "task_name": "AM926EF",
+  "ctsk": "0xc1d493f8"
+ },
+ {
+  "entry": "0x102fba3c",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102fba86",
+  "creator_mod": "boot",
+  "task_name": "PTPIP",
+  "ctsk": "&DAT_c1816b58"
+ },
+ {
+  "entry": "0x102fcfec",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102fd052",
+  "creator_mod": "boot",
+  "task_name": "PTPPOS",
+  "ctsk": "&DAT_c1816d20"
+ },
+ {
+  "entry": "0x102fe552",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102fe5aa",
+  "creator_mod": "boot",
+  "task_name": "PTPSIC",
+  "ctsk": "&DAT_c1816f04"
+ },
+ {
+  "entry": "0x1017f580",
+  "name": "FUN_1017f580",
+  "mod": "lib",
+  "creator": "0x1017f606",
+  "creator_mod": "lib",
+  "task_name": null,
+  "ctsk": "0xc238c568"
+ },
+ {
+  "entry": "0x101dc034",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x101dcad2",
+  "creator_mod": "drivers/gpio",
+  "task_name": null,
+  "ctsk": "0xc215ec00"
+ },
+ {
+  "entry": "0x1011003c",
+  "name": "FUN_1011003c",
+  "mod": "drivers/imp",
+  "creator": "0x1011005e",
+  "creator_mod": "drivers/imp",
+  "task_name": null,
+  "ctsk": "param_1"
+ },
+ {
+  "entry": "0x100db476",
+  "name": "FUN_100db476",
+  "mod": "drivers/tg",
+  "creator": "0x100db5ec",
+  "creator_mod": "drivers/tg",
+  "task_name": "AudSvEv1",
+  "ctsk": "0xc1d49448"
+ },
+ {
+  "entry": "0x1008fe9a",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x100ddbca",
+  "creator_mod": "drivers/tg",
+  "task_name": null,
+  "ctsk": "0xc1d498c8"
+ },
+ {
+  "entry": "0x10053766",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x100537fa",
+  "creator_mod": "kernel/syscalls",
+  "task_name": "PKGB1",
+  "ctsk": "0xc208c540"
+ },
+ {
+  "entry": "0x10172e14",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x10172e32",
+  "creator_mod": "kernel/tk-glue",
+  "task_name": null,
+  "ctsk": "param_1"
+ },
+ {
+  "entry": "0x102b0510",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102b0540",
+  "creator_mod": "lib/efiutils",
+  "task_name": null,
+  "ctsk": "&DAT_c18d9e70"
+ },
+ {
+  "entry": "0x102e2740",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102e2774",
+  "creator_mod": "lib/fileapi",
+  "task_name": "PTPCMD",
+  "ctsk": "&DAT_c18e96cc"
+ },
+ {
+  "entry": "0x102e416a",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102e45fc",
+  "creator_mod": "lib/fileapi",
+  "task_name": "WDCble",
+  "ctsk": "0xc296328c"
+ },
+ {
+  "entry": "0x102e64c0",
+  "name": "FUN_102e64c0",
+  "mod": "lib/fileapi",
+  "creator": "0x102e6806",
+  "creator_mod": "lib/fileapi",
+  "task_name": "WDCbtcE",
+  "ctsk": "0xc296369c"
+ },
+ {
+  "entry": "0x102e7328",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102e73bc",
+  "creator_mod": "lib/fileapi",
+  "task_name": "WDCwdcES",
+  "ctsk": "0xc2963948"
+ },
+ {
+  "entry": "0x102e9cf4",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102e9d84",
+  "creator_mod": "lib/fileapi",
+  "task_name": "WDCwifEC",
+  "ctsk": "0xc2964110"
+ },
+ {
+  "entry": "0x102ed140",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102ed3fa",
+  "creator_mod": "lib/fileapi",
+  "task_name": "GuiObEv1",
+  "ctsk": "0xc1f9dee0"
+ },
+ {
+  "entry": "0x101935d0",
+  "name": "FUN_101935d0",
+  "mod": "modules/gen/0x1019",
+  "creator": "0x10193872",
+  "creator_mod": "modules/gen/0x1019",
+  "task_name": null,
+  "ctsk": "0xc2188840"
+ },
+ {
+  "entry": "0x104a8488",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x104a84b2",
+  "creator_mod": "modules/gen/0x104a",
+  "task_name": "GuiDeEv1",
+  "ctsk": "0xc207c4b4"
+ },
+ {
+  "entry": "0x1051fc66",
+  "name": "FUN_1051fc66",
+  "mod": "modules/gen/0x1051",
+  "creator": "0x1051fc7a",
+  "creator_mod": "modules/gen/0x1051",
+  "task_name": null,
+  "ctsk": "&DAT_c1d36a50"
+ },
+ {
+  "entry": "0x101c1e5c",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x101c23cc",
+  "creator_mod": "services/audio",
+  "task_name": null,
+  "ctsk": "0xc1902b70"
+ },
+ {
+  "entry": "0x10208c8a",
+  "name": "FUN_10208c8a",
+  "mod": "services/capture",
+  "creator": "0x10208cda",
+  "creator_mod": "services/capture",
+  "task_name": null,
+  "ctsk": "param_1"
+ },
+ {
+  "entry": "0x1021499a",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x102149f4",
+  "creator_mod": "services/clock",
+  "task_name": "TPISFLG",
+  "ctsk": "0xc1f94e68"
+ },
+ {
+  "entry": "0x102516a2",
+  "name": "FUN_102516a2",
+  "mod": "services/hdmi",
+  "creator": "0x10251784",
+  "creator_mod": "services/hdmi",
+  "task_name": "DisSvD00",
+  "ctsk": "0xc1d53768"
+ },
+ {
+  "entry": "0x1026c9b8",
+  "name": "FUN_1026c9b8",
+  "mod": "services/hdmi",
+  "creator": "0x1026ca06",
+  "creator_mod": "services/hdmi",
+  "task_name": "FILSVEV3",
+  "ctsk": "0xc1d6d570"
+ },
+ {
+  "entry": "0x1038fa86",
+  "name": "FUN_1038fa86",
+  "mod": "services/playback",
+  "creator": "0x1038fab4",
+  "creator_mod": "services/playback",
+  "task_name": null,
+  "ctsk": "0xc1f13608"
+ },
+ {
+  "entry": "0x10354f78",
+  "name": "FUN_10354f78",
+  "mod": "services/ptp",
+  "creator": "0x1035509a",
+  "creator_mod": "services/ptp",
+  "task_name": "GuiAfEv1",
+  "ctsk": "0xc1f9b258"
+ },
+ {
+  "entry": "0x1018befc",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x1018bf1c",
+  "creator_mod": "services/settings",
+  "task_name": null,
+  "ctsk": "param_1"
+ },
+ {
+  "entry": "0x1018c0da",
+  "name": "FUN_1018c0da",
+  "mod": "services/settings",
+  "creator": "0x1018c220",
+  "creator_mod": "services/settings",
+  "task_name": "IPUDREV1",
+  "ctsk": "0xc1d3565c"
+ },
+ {
+  "entry": "0x101ee980",
+  "name": "FUN_101ee980",
+  "mod": "services/settings",
+  "creator": "0x101ee9a0",
+  "creator_mod": "services/settings",
+  "task_name": null,
+  "ctsk": "param_1"
+ },
+ {
+  "entry": "0x1032baf2",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x10309100",
+  "creator_mod": "services/storage",
+  "task_name": null,
+  "ctsk": "0xc29250c8"
+ },
+ {
+  "entry": "0x1030a2e4",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x1030a314",
+  "creator_mod": "services/storage",
+  "task_name": "WT_DE",
+  "ctsk": "&DAT_c18faba0"
+ },
+ {
+  "entry": "0x10172e14",
+  "name": "?",
+  "mod": "?",
+  "creator": "0x1015c736",
+  "creator_mod": "services/videopipe",
+  "task_name": null,
+  "ctsk": "param_1"
+ }
+]

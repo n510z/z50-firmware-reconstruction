@@ -1,0 +1,20 @@
+data-декларации: 48336 (per-file инъекция)
+cc-check: 500 files, gcc=C:/msys64/mingw64/bin/gcc.exe, mode=strict
+  [strict] 200/500 ok=95 bad=105
+  [strict] 400/500 ok=185 bad=215
+[strict] result: ok=225 (45.0%) bad=275
+  FAIL	10284274_FUN_10284274.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp0evugk_i.c:3: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\storage\10284274_FUN_10284274.c:17:21: error: 'PTR_LAB_102841e6_1
+  FAIL	10270818_FUN_10270818.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp4qxnidsu.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\storage\10270818_FUN_10270818.c:16:3: error: too few arguments to
+  FAIL	1021ad46_FUN_1021ad46.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmppj71d_2x.c:5: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\clock\1021ad46_FUN_1021ad46.c:19:3: error: too few arguments to f
+  FAIL	101d9348_FUN_101d9348.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpxq1nw3xs.c:3: | %USERPROFILE%\Desktop\firewere\firmware\auto\drivers\gpio\101d9348_FUN_101d9348.c:28:3: error: too few arguments to fun
+  FAIL	11a87234_FUN_11a87234.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpzzmbvpeh.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\drivers\soc\11a87234_FUN_11a87234.c:28:18: error: 'switchD_11aecfc8' undec
+  FAIL	104f9ece_FUN_104f9ece.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp94vitguf.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x104f\104f9ece_FUN_104f9ece.c:24:14: error: too many argument
+  FAIL	1049c806_FUN_1049c806.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmprx1xtgq7.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x1049\1049c806_FUN_1049c806.c:27:12: error: invalid use of vo
+  FAIL	100f4378_FUN_100f4378.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpouno5jhh.c:7: | %USERPROFILE%\Desktop\firewere\firmware\auto\drivers\shutter\100f4378_FUN_100f4378.c:69:43: error: invalid use of array
+  FAIL	10133afe_FUN_10133afe.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpi4ds5_8f.c:3: | %USERPROFILE%\Desktop\firewere\firmware\auto\drivers\lens\10133afe_FUN_10133afe.c:45:5: error: too few arguments to fun
+  FAIL	11ace324_FUN_11ace324.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp7unvdeuq.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\wireless\core\11ace324_FUN_11ace324.c:35:15: error: too many arguments to 
+  FAIL	10073cb2_FUN_10073cb2.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp3gkfb5__.c:9: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\capture\10073cb2_FUN_10073cb2.c:33:3: error: too few arguments to
+  FAIL	100722b6_FUN_100722b6.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpizjel0c4.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\capture\100722b6_FUN_100722b6.c:26:54: error: invalid use of void
+  FAIL	101ab23a_FUN_101ab23a.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmp48ug04xj.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\settings\101ab23a_FUN_101ab23a.c:23:3: error: too many arguments 
+  FAIL	104d3678_thunk_104d3678_FUN_102a4e5a.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpy90ajqa2.c:2: | %USERPROFILE%\Desktop\firewere\firmware\auto\services\network\104d3678_thunk_104d3678_FUN_102a4e5a.c:14:12: error: conf
+  FAIL	1023be8a_FUN_1023be8a.c	In file included from %USERPROFILE%\AppData\Local\Temp\tmpiivsyogt.c:23: | %USERPROFILE%\Desktop\firewere\firmware\auto\modules\gen\0x1023\1023be8a_FUN_1023be8a.c:39:3: error: 'DAT_c1f57648_3' u

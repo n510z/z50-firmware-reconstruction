@@ -1,0 +1,58 @@
+{
+  "mode": "diff-funcs",
+  "funcs": {
+    "imp_tiles_compute": {
+      "orig": "0x100bc20a (Thumb [S])",
+      "note": "desc{+0 type u8, +4 W u16}, dual, out[5xu16]",
+      "cases": 64,
+      "mismatched": 0,
+      "first_bad": null,
+      "equivalent": true
+    },
+    "stage_dims_prepare": {
+      "orig": "0x100cb018 (Thumb [S])",
+      "note": "type, w, h, out[4xu16] — контракты >>3/0x100/cap",
+      "cases": 288,
+      "mismatched": 0,
+      "first_bad": null,
+      "equivalent": true
+    },
+    "sensor_request_type_build": {
+      "orig": "0x1011e0cc (Thumb [S])",
+      "note": "6 аргументов (msg[0],[1],[5],—,[2],p6) -> тип запроса 0..11",
+      "cases": 2160,
+      "mismatched": 0,
+      "first_bad": null,
+      "equivalent": true
+    },
+    "resizer_stage_t1_select": {
+      "orig": "0x10100efa (Thumb [S])",
+      "note": "(area, mode) -> запись T1 или 0 (таблицы 0x1136e4dc)",
+      "cases": 64,
+      "mismatched": 17,
+      "first_bad": {
+        "case": "area=4,mode=2",
+        "equal": false,
+        "orig": "",
+        "mine": ""
+      },
+      "equivalent": false
+    },
+    "resizer_stage_t2_select": {
+      "orig": "0x10100f24 (Thumb [S])",
+      "note": "(area, mode) -> запись T2 или 0 (таблицы 0x1136e564)",
+      "cases": 64,
+      "mismatched": 17,
+      "first_bad": {
+        "case": "area=4,mode=2",
+        "equal": false,
+        "orig": "",
+        "mine": ""
+      },
+      "equivalent": false
+    }
+  },
+  "cases": 2640,
+  "mismatched": 34,
+  "verdict": "FAIL"
+}
