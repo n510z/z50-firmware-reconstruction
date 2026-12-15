@@ -102,7 +102,7 @@ eSOL eT-Kernel Multi-Core Edition — [HYP]). The SMP T-Kernel specification sta
 that **the numeric function codes are "実装定義" (implementation-defined)** (§3.2.5), so
 the shift by 6 is a vendor's choice, not an error. Take the semantics of each call from
 the SMP spec (it is more complete than 2.0 regarding names/domains/processors), and the
-`T_Cxxx` structures — with the `domid/assprc/oname[8]` fields (see TKERNEL2-MANUAL-RU.md §3.3).
+`T_Cxxx` structures — with the `domid/assprc/oname[8]` fields (see [TKERNEL2-MANUAL-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §3.3).
 
 The six cut-out numbers are not explained by the specification (in SMP T-Kernel both
 candidate blocks — task exceptions and `get/set_tsp/rid/cpr` — are present);
@@ -145,7 +145,7 @@ block 0x11ab–0x11bf and are not analyzed). Thumb-`svc` were not searched for.
    `build/arm_entries.txt` (previously Ghidra did not create `tk_set_flg 0x10036338`,
    `td_hok_int`, `console_out`, `_GetKernelCommonArea`, `seg_svc_010b`). The Ghidra
    run3d re-export → re-imported into the tree (see RECONSTRUCTION-STATUS 2026-11-10).
-3. ✔ `docs/MESSAGES.md`: `tools/repair_callgraph.py` takes the senders/receivers from the
+3. ✔ [`docs/MESSAGES.md`](messages.md): `tools/repair_callgraph.py` takes the senders/receivers from the
    map (`tk_set_flg/sig_sem/wup_tsk/snd_mbx/snd_mbf, nk_evf_set` against
    `tk_wai_flg/wai_sem/slp_tsk/rcv_mbx/rcv_mbf, nk_evf_*wait*`); previously there were
    `0x10035fb8` (= `tk_cre_sem`), `0x10036230` (= `tk_ref_mbx`) and the message buffers
@@ -184,7 +184,7 @@ A quick cheat sheet of the "correct" addresses for your own tasks/patches:
 Calling from your own ARM code — through these wrappers with a plain `blx`
 (AAPCS, r0–r3 + stack). The wrappers are ARM code (not Thumb). Directly:
 `ip = opcode`; for 5+ arguments `r4 = address of the fifth argument`; `svc #6` —
-see TKERNEL2-MANUAL-RU.md §4.
+see [TKERNEL2-MANUAL-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §4.
 
 ---
 
@@ -323,7 +323,7 @@ see TKERNEL2-MANUAL-RU.md §4.
   `0x10038a7c`):
   `TSysPrNum 2, TKerPrNum 2, TMaxTskId 512, TMaxDomId 100, TTimPeriod 1,
   TSVCLimit 3, TInitTskPri 250, TSmpcallIpiIrq 1 …` — analysis in
-  TKERNEL2-MANUAL-RU.md §1.1.
+  [TKERNEL2-MANUAL-RU.md](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §1.1.
 - **Nikon DebugTool** (`services/settings`, the `FUN_101ab474` Task Monitor) calls
   `td_ref_tsk 0x10035e18`, `td_inf_tsk 0x10035b8c`, `td_ref_dsname 0x10035d40` —
   exactly the functions Table 2 gives → the DS numbering is confirmed by Nikon's code;

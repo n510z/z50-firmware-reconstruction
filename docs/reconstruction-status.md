@@ -4,7 +4,7 @@
 
 > Archival document. Original: Z:\proshivka\firewere\docs\RECONSTRUCTION-STATUS.md, 2026-11-12.
 
-Tags (the tags of the original are given in Latin form): [CAM] — proven on camera; [CAM Snn] — proven on camera, reference to blueprint item Snn; [CAM blob] — proven on camera (sensor blob); [CAM+STATIC] — camera/static correlation; [STATIC] — statics (decompiled code/disassembly); [QEMU] — executed in QEMU; [UNI] — Unicorn; [HYP] — assumption (source tags [ГИПОТЕЗА]/[П]/[H]); [SYNTH] — synthetic input, not camera data; [SEND] — the "sender" marker of the MESSAGES.md message table (not an evidence class).
+Tags (the tags of the original are given in Latin form): [CAM] — proven on camera; [CAM Snn] — proven on camera, reference to blueprint item Snn; [CAM blob] — proven on camera (sensor blob); [CAM+STATIC] — camera/static correlation; [STATIC] — statics (decompiled code/disassembly); [QEMU] — executed in QEMU; [UNI] — Unicorn; [HYP] — assumption (source tags [ГИПОТЕЗА]/[П]/[H]); [SYNTH] — synthetic input, not camera data; [SEND] — the "sender" marker of the [MESSAGES.md](messages.md) message table (not an evidence class).
 
 ## Update 2026-11-12: kernel call audit, handlers from tables, run3l re-export
 
@@ -77,7 +77,7 @@ directly — 46 of the 62 wrappers and all their signatures were foreign. Done:
 - `repair_callgraph.py`: message senders/receivers and IRQ registrations — from the svc
   map (before: `0x10035fb8` = tk_cre_sem, `0x10036230` = tk_ref_mbx, message buffers,
   `tk_def_int` = `0x10036278` = tk_ref_mpl). 35 IRQ registrations found (was 0).
-  MESSAGES.md, BOOT-SEQUENCE.md, WRITERS-MAP.md rebuilt.
+  [MESSAGES.md](messages.md), [BOOT-SEQUENCE.md](boot-sequence.md), [WRITERS-MAP.md](writers-map.md) rebuilt.
 - `include/tk/tkernel.h`: prototypes of the glue `nk_evf_*`, `NK_EVF`, `TWF_*`,
   `tk_get_cfn`; `src/kernel/tk_syscalls.c`: the full table (132 entries).
 - Checks: cc-check strict main — 100% (after `gen_data_protos.py`; without it
@@ -199,13 +199,13 @@ directly — 46 of the 62 wrappers and all their signatures were foreign. Done:
     pause/determinism — all PASS, the demo frame `build/snake-frame.ppm`).
   - `src/apps/snake/snake_app.c` — the camera glue code [HYP]; **both files compile
     cleanly for ARM Cortex-A15 Thumb** and on the host (src_check 19/19).
-  - Theory and the tiers D1–D5: `docs/LOADER-AND-APPS-RU.md`.
+  - Theory and the tiers D1–D5: [`docs/LOADER-AND-APPS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/LOADER-AND-APPS-RU.md).
 - **Documents for the future AI/sessions:**
-  - `docs/AI-NAVIGATION-RU.md` — how to find one's way in the 47k tree (INDEX.csv,
+  - [`docs/AI-NAVIGATION-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/AI-NAVIGATION-RU.md) — how to find one's way in the 47k tree (INDEX.csv,
     verified.json, _MODULE.md, callgraph, the evidence classes, the document map).
-  - `docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md` — the gaps (G1–G7) + the maximal plan
+  - [`docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md) — the gaps (G1–G7) + the maximal plan
     (tiers A–D with acceptance criteria).
-  - `docs/EMU-EXPERIMENTS-RU.md` — the emulator runs and the addresses for further
+  - [`docs/EMU-EXPERIMENTS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/EMU-EXPERIMENTS-RU.md) — the emulator runs and the addresses for further
     reconstruction (loader, buttons, screen, open gate), experiments E-01…E-03, C-next.
 
 ## Update 2026-11-08 (night 2): Stages 1/3/4 of the "Recreate and improve" plan
@@ -220,7 +220,7 @@ directly — 46 of the 62 wrappers and all their signatures were foreign. Done:
   — the post-increment moved ip to slot+4 → inthdr_startup got dintno+1
   → hll_inthdr[N+1]=NULL → blx into nowhere. The stock has the writeback ON the slot.
   The timer did not catch the bug (the raw handler does not read the ip argument).
-- **docs/TASK-ATLAS.md**: all 34 stock tasks (19 with names from the registry
+- **[docs/TASK-ATLAS.md](task-atlas.md)**: all 34 stock tasks (19 with names from the registry
   FUN_101730f4: PTPIP/DisSvD00/GuiAfEv1/WDC*/IPUDREV1/AM926EF/FILSVEV3...)
   + 35 IRQ registrations. Semantic hypotheses per module.
 - **Stage 3.5 — the diff registry of 2692 cases PASS**: t1/t2_select (90+90)
@@ -258,7 +258,7 @@ directly — 46 of the 62 wrappers and all their signatures were foreign. Done:
      labels) were NOT applied at all — the stub included the source from disk instead
      of writing the prepared text. It worked purely by chance (the data_decls
      injection was separate). Now — the text directly.
-- **MESSAGES.md**: 429 rows marked ([SEND] 427 + [CAM] anchors), 59 honestly
+- **[MESSAGES.md](messages.md)**: 429 rows marked ([SEND] 427 + [CAM] anchors), 59 honestly
   marked "dark zone: FUN_… outside the decompiled code" (all — functions from
   the non-decompiled areas, 0 callers).
 - **The P4 tools ready for a camera session**: tools/patch_p4_playback.py
@@ -311,7 +311,7 @@ directly — 46 of the 62 wrappers and all their signatures were foreign. Done:
   (mode≥count → t1/t2_select → 0 → the gate is closed). Patch candidates
   A (editing the 1920 entry) / B (editing the selector) — to be chosen by a
   runtime trace of msg->pad0[] from the camera (the final stage).
-- **Phase 3**: docs/MESSAGES.md — 427/489 messages marked [SEND]
+- **Phase 3**: [docs/MESSAGES.md](messages.md) — 427/489 messages marked [SEND]
   (the domain by the callgraph modules; the [CAM] anchors preserved; 59 without
   a module) — tools/msg_autoname.py. tools/proto_consensus.py — a map of the 6,676
   arity mismatches of Ghidra; CONCLUSION: voting by calls is NOT applicable to strict
@@ -374,7 +374,7 @@ Update 2026-11-07, a continuation of Stages 3/5 (the sensor, P1, the svc#6 journ
   "entry + preview" pairs per scenario. **CORRELATION [CAM+STATIC]: imp0+0x4c8 at
   4K→3280 recording = 3984 = the dst W of the full template.** Raw xrefs to the
   entries are 0 — the access is by base+index (to pin the base — candidates are the
-  0x11dc0042 family, the top-reader 0x101806xx). In WRITERS-MAP.md.
+  0x11dc0042 family, the top-reader 0x101806xx). In [WRITERS-MAP.md](writers-map.md).
 - **Stage 5: the svc#6 journal works** (`tools/qemu_svc_journal.py`): all
   the tk_* wrappers are ARM with the push/add/push layout, `ldr ip,[pc,#0xc]`,
   `svc #6` at +0x10; GDB-RSP breakpoints on the svc sites, a log of the code+arguments.
@@ -458,7 +458,7 @@ Update 2026-11-07, Stages 1–2 of the "Understand and resume" plan (the call ma
   (INTID, dispatcher)** — 35 interrupt registrations (IRQ 49–64, 101, 110, 114,
   132/133, 186–191, 227/228, 230/233/236, 247/248); **task_create_helper
   0x10172c6a** — 34 tasks with entry resolution (&LAB_xxx). Documents:
-  `docs/BOOT-SEQUENCE.md` (tasks+IRQ), `docs/MESSAGES.md` (489 ids 0x41xxxxxx
+  [`docs/BOOT-SEQUENCE.md`](boot-sequence.md) (tasks+IRQ), [`docs/MESSAGES.md`](messages.md) (489 ids 0x41xxxxxx
   with sender/waiter candidates). tk-names: **57/61** wrappers
   (family-matching by code>>16 — in Nikon the low field diverges from the official spec).
 - **INTEGRATION INTO THE TREE**: 99 `_MODULE.md` files got a "Calls (callgraph)"
@@ -530,9 +530,9 @@ Update 2026-11-07 (the "gap map and the path to full firmware" session):
 - **The image selftest: 19/19** (the tile examples 4000/3446/1866 [CAM S88] added);
 - **resizer_gen**: the T2 laws confirmed on the 39/39 extracted entries (0 violations,
   15 extraction gaps); a generator of skeletons of new steps [SYNTH];
-- **The completeness roadmap**: docs/ROADMAP-FULL-FIRMWARE.md (the tiers Ya1–Ya4);
+- **The completeness roadmap**: [docs/ROADMAP-FULL-FIRMWARE.md](roadmap-full-firmware.md) (the tiers Ya1–Ya4);
 - **The camera scenarios and the build specs**: docs/CAMERA-PLAYBOOK-RU.md,
-  docs/CAMERA-BUILD-SPECS.md (the FEE7 NOR dump, P1, P7, P4, SVC);
+  [docs/CAMERA-BUILD-SPECS.md](camera-build-specs.md) (the FEE7 NOR dump, P1, P7, P4, SVC);
 - **The typing infrastructure**: tools/gen_type_seed.py + E:/new/tools/ghidra-server/
   Z50TypeSeed.java + tools/reexport_typed.py (Ghidra 12.2 + JDK 25 in
   E:/new/.toolchain/reverse) — a re-export with types/names before the analysis.
@@ -548,7 +548,7 @@ Date: 2026-11-06. Data source: the Ghidra export `E:/new/reports/ghidra-full/exp
    by the native QEMU model of the Nikon project: checkpoint_reached=true, the
    self-tests **16/16 PASS** (a GDB-RSP reading of recon_results); the differential
    equivalence of memcpy/bzero with the original EG — **62/62 PASS** (Unicorn).
-   Details: docs/PROOF-OF-WORKING.md; an analysis of the omissions: docs/GAPS-AND-ANSWERS.md.
+   Details: [docs/PROOF-OF-WORKING.md](proof-of-working.md); an analysis of the omissions: [docs/GAPS-AND-ANSWERS.md](gaps-and-answers.md).
 
 1. **The symbol map** (`symbols/symbols.json`, 2,647 entries):
    - 225 verified addresses (the blueprint: the kernel, libc, the cache, the sensor,

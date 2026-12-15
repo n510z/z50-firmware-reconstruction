@@ -26,7 +26,7 @@ ROM вектор 0x10020000 (ARM)
 ```
 
 Порядок старта задач (кто первый — по приоритетам T_CTSK в init'ах, полная
-таблица 34 входов в BOOT-SEQUENCE.md). Группа 2 регистратора = PTP-операции
+таблица 34 входов в [BOOT-SEQUENCE.md](boot-sequence.md)). Группа 2 регистратора = PTP-операции
 `0x11387fe0` [STATIC/QEMU v10].
 
 ## 2. Старт LiveView (StartLV = 0x3)
@@ -101,6 +101,6 @@ D1F0=1 → 0x920A/0x920B [CAM].
 
 ### Как проверять/обновлять трассы
 - полные графы: `build/callgraph.json` (классы доверия в рёбрах);
-- значения регистров: `docs/WRITERS-MAP.md` (кто пишет);
-- задачи/IRQ: `docs/BOOT-SEQUENCE.md`; сообщения: `docs/MESSAGES.md`;
+- значения регистров: [`docs/WRITERS-MAP.md`](writers-map.md) (кто пишет);
+- задачи/IRQ: [`docs/BOOT-SEQUENCE.md`](boot-sequence.md); сообщения: [`docs/MESSAGES.md`](messages.md);
 - регресс после правок: `verify.cmd` (ALL PASS) + `check_tree` 47 052/0.

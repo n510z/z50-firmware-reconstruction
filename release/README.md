@@ -12,10 +12,10 @@ the release and is not distributed.
 
 | Asset | Size | SHA-256 | Built from |
 |---|---|---|---|
-| `EG-RECON.BIN` | 31 404 090 B | `14c370c6175eef121873424c641c5b9a984395dae3262c3a8af6d96e06b003dd` | `image/start.S` + `image/selftest.c` (+ `src/lib/mem.c`); 3 440 B of code |
+| `EG-RECON.BIN` | 31 404 090 B | `14c370c6175eef121873424c641c5b9a984395dae3262c3a8af6d96e06b003dd` | [`image/start.S`](../image/start.S) + [`image/selftest.c`](../image/selftest.c) (+ [`src/lib/mem.c`](../src/lib/mem.c)); 3 440 B of code |
 | `EG-RECON-V2.BIN` | 31 404 090 B | `33d9905f4fd184518eda030915a9c9b9c8699fe3d0573e3b5e314b90c718aaae` | the official T-Kernel 2.0 kernel (T-License, built from sources) + the z50a15 port + `image/{start_v2.S, selftest.c, kernel_main.c}`; 85 104 B of code |
-| `EG-RECON.elf` | see `SHA256SUMS.txt` | see `SHA256SUMS.txt` | the unstripped ELF of the v1 build; symbol addresses in `EG-RECON-manifest.json` |
-| `EG-RECON-V2.elf` | see `SHA256SUMS.txt` | see `SHA256SUMS.txt` | the unstripped ELF of the v2 build; symbol addresses in `EG-RECON-V2-manifest.json` |
+| `EG-RECON.elf` | see `SHA256SUMS.txt` | see `SHA256SUMS.txt` | the unstripped ELF of the v1 build; symbol addresses in [`EG-RECON-manifest.json`](../evidence/EG-RECON-manifest.json) |
+| `EG-RECON-V2.elf` | see `SHA256SUMS.txt` | see `SHA256SUMS.txt` | the unstripped ELF of the v2 build; symbol addresses in [`EG-RECON-V2-manifest.json`](../evidence/EG-RECON-V2-manifest.json) |
 
 Build toolchain: GNU Arm Embedded 15.2.1. Both `.BIN` files are padded with `0xFF` to the full
 EG flash partition size (31 404 090 B) — that is the **loader contract** (the stock reads

@@ -7,8 +7,8 @@
 Tags (the tags of the original are given in Latin form): [CAM] — confirmed on the camera; [EMU] — only a model/emulator (Unicorn/QEMU/test stand); [HYP] — hypothesis, not verified.
 
 Date: 2026-11-07. Sources: output/install-safe/INSTALL-RU.md, output/*/INSTALL-RU.md,
-docs/S79-CAMERA-RU.md, docs/V11-CAMERA-AND-S78-RU.md, docs/research/USB-S70R-CAMERA-RU.md,
-docs/research/PTP-DEBUGGER-RU.md, AGENTS.md. Everything that concerns the camera is
+[docs/S79-CAMERA-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/S79-CAMERA-RU.md), [docs/V11-CAMERA-AND-S78-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/V11-CAMERA-AND-S78-RU.md), [docs/research/USB-S70R-CAMERA-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/USB-S70R-CAMERA-RU.md),
+[docs/research/PTP-DEBUGGER-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/PTP-DEBUGGER-RU.md), AGENTS.md. Everything that concerns the camera is
 performed by the camera owner only; the researcher prepares builds and
 instructions and analyzes the artifacts.
 

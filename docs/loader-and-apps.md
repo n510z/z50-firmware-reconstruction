@@ -12,7 +12,7 @@ Date: 2026-11-09, status updated 2026-11-13.
 > in build S138 and newer; Snake runs on the camera (S138/S139). "Snake without a
 > camera" and the NES emulator run on the camera according to the owner's word
 > (2026-11-12). The current reference is
-> `emulator/docs/research/APPS-PLATFORM-RU.md`; the summary "what works, what does
+> [`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md); the summary "what works, what does
 > not" and the rules for applications —
 > [TKERNEL2-MANUAL-RU.md](tkernel2-manual.md) §17.
 >
@@ -138,7 +138,7 @@ host test) + a wrapper via `app_api_t`. Snake is the template sample.
 | Tier | What | Status | Acceptance criterion |
 |---|---|---|---|
 | D1 | Snake core + host test | ✅ done | gcc test PASS, PPM frame |
-| D2 | button keymap (experiment E-01) via USB | ✅ done: 6 buttons [CAM], the rest [STATIC] | the bit→key table in `exmcu.h`, `emulator/tools/nka/z50.h` |
+| D2 | button keymap (experiment E-01) via USB | ✅ done: 6 buttons [CAM], the rest [STATIC] | the bit→key table in [`exmcu.h`](../include/fw/exmcu.h), [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h) |
 | D3 | confirm `file_read` (E-03) | ✅ done: `0x102e37b8` [QEMU]+[CAM] | the loader reads the application from the card |
 | D4 | mini-loader (appended + a menu row) | ✅ done: S138 [CAM] | reads NKA, starts the task; photo_safe |
 | D5 | rendering into the overlay on the camera | ✅ done: S138/S139 [CAM] | the game frame on the LCD, clean exit |
@@ -152,7 +152,7 @@ following the pyramid. D2/D3 are cheap and unlock everything else.
 - ABI and addresses: `include/fw/app_api.h`, `include/fw/exmcu.h`,
   `include/hw/hw_map_ext.h`.
 - Address experiments: [EMU-EXPERIMENTS-RU.md](emu-experiments.md).
-- Proven task/file mechanics: `emulator/docs/AGENTS.md` (S20–S31),
-  `docs/TASK-ATLAS.md`.
+- Proven task/file mechanics: [`emulator/docs/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/AGENTS.md) (S20–S31),
+  [`docs/TASK-ATLAS.md`](task-atlas.md).
 - The general plan and boundaries:
   [GAPS-AND-IMPROVEMENT-PLAN-RU.md](gaps-and-improvement-plan.md).

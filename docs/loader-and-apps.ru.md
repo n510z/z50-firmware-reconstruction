@@ -11,7 +11,7 @@
 > **СТАТУС 2026-11-13: сделано и работает на камере.** Загрузчик NKA1 прошит в
 > сборке S138 и новее; «Змейка» работает на камере (S138/S139). «Змейка без
 > камеры» и эмулятор NES работают на камере со слов владельца (2026-11-12).
-> Актуальный справочник — `emulator/docs/research/APPS-PLATFORM-RU.md`; сводка
+> Актуальный справочник — [`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md); сводка
 > «что работает, что нет» и правила для приложений —
 > [TKERNEL2-MANUAL-RU.md](tkernel2-manual.ru.md) §17.
 >
@@ -131,7 +131,7 @@ T-Kernel: прошивка остаётся родной, поверх неё �
 | Ярус | Что | Статус | Критерий приёмки |
 |---|---|---|---|
 | D1 | Ядро змейки + хост-тест | ✅ сделано | gcc-тест PASS, PPM-кадр |
-| D2 | keymap кнопок (опыт E-01) по USB | ✅ сделано: 6 кнопок [CAM], остальные [STATIC] | таблица бит→клавиша в `exmcu.h`, `emulator/tools/nka/z50.h` |
+| D2 | keymap кнопок (опыт E-01) по USB | ✅ сделано: 6 кнопок [CAM], остальные [STATIC] | таблица бит→клавиша в [`exmcu.h`](../include/fw/exmcu.h), [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h) |
 | D3 | `file_read` подтвердить (E-03) | ✅ сделано: `0x102e37b8` [QEMU]+[CAM] | загрузчик читает приложение с карты |
 | D4 | mini-loader (appended + строка меню) | ✅ сделано: S138 [CAM] | читает NKA, стартует задачу; photo_safe |
 | D5 | отрисовка в оверлей на камере | ✅ сделано: S138/S139 [CAM] | кадр игры на LCD, выход чистый |
@@ -144,5 +144,5 @@ T-Kernel: прошивка остаётся родной, поверх неё �
 ## 6. Связанные документы
 - ABI и адреса: `include/fw/app_api.h`, `include/fw/exmcu.h`, `include/hw/hw_map_ext.h`.
 - Адреса-опыты: [EMU-EXPERIMENTS-RU.md](emu-experiments.ru.md).
-- Доказанная механика задач/файлов: `emulator/docs/AGENTS.md` (S20–S31), `docs/TASK-ATLAS.md`.
+- Доказанная механика задач/файлов: [`emulator/docs/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/AGENTS.md) (S20–S31), [`docs/TASK-ATLAS.md`](task-atlas.md).
 - Общий план и границы: [GAPS-AND-IMPROVEMENT-PLAN-RU.md](gaps-and-improvement-plan.ru.md).

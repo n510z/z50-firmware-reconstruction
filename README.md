@@ -8,7 +8,7 @@ A readable reconstruction of the EG module of the Nikon Z50 firmware (decoded im
 the EG module loads at `0x10020000`, SHA-256 of the stock image `57e834fa…`). The starting
 point of the research series of 2026-11 is a complete Ghidra decompiled export (≈47 000
 functions) produced from the authors' own firmware. The repository has three layers:
-(1) **curated clean C** written against verified contracts (`src/`, `image/`), (2) a **map of
+(1) **curated clean C** written against verified contracts ([`src/`](src/), [`image/`](image/)), (2) a **map of
 contracts** with evidence classes in file headers and in [docs/code-map.md](docs/code-map.md),
 (3) the **EG-RECON and EG-RECON-V2 images**, built only from sources and executed in QEMU and
 Unicorn — the reports with the numbers live in [evidence/README.md](evidence/README.md).
@@ -44,11 +44,11 @@ was verified on a physical camera):
 - [per-file checks](evidence/cc-perfile.summary.json) without linking the tree: **51 615/51 615** files (100.0 %), [ARM926](evidence/cc-perfile-arm926.summary.json) —
   **6338/6359** (99.67 %) [STATIC].
 
-Never executed on a camera: the EG-RECON* images themselves, any code from `image/` as a
-firmware replacement, the `src/apps/snake/snake_app.c` application ([HYP] — never run in QEMU
+Never executed on a camera: the EG-RECON* images themselves, any code from [`image/`](image/) as a
+firmware replacement, the [`src/apps/snake/snake_app.c`](src/apps/snake/snake_app.c) application ([HYP] — never run in QEMU
 or on a camera; the game core is tested by host gcc), the P4 patch candidate ([PLANNED]).
 Camera facts (the [CAM] tag) come from the S0–S111 sessions and later ones (E-01…E-04) and are
-recorded in file headers and in `docs/`; the source files keep their own local status words.
+recorded in file headers and in [`docs/`](docs/); the source files keep their own local status words.
 
 A discrepancy worth knowing: the headers of several sources and the name of the kernel port
 (`z50a15`) show that the reconstruction project assumed a "Cortex-A15". Later hardware probes
@@ -72,18 +72,18 @@ historical part of the project): read "Cortex-A15" there as the assumption of th
 | `[UNKNOWN]` | unknown |
 | `[EMU]` | model only: Unicorn / QEMU / test stand |
 | `[SYNTH]` | synthetic data, not from the camera |
-| `[SEND]` | the "sender" marker of the message table (`docs/messages`) — not an evidence class |
+| `[SEND]` | the "sender" marker of the message table ([`docs/messages`](docs/messages.md)) — not an evidence class |
 
 ## Repository map
 
 | Path | Contents |
 |---|---|
-| [`src/`](docs/code-map.md) | curated C: T-Kernel wrappers, drivers (sensor, resizer, IMP), services (capture, movie, playback, PTP), lib, applications |
-| [`include/`](docs/code-map.md) | headers: MMIO map (`hw/`), firmware contracts (`fw/`), T-Kernel (`tk/`), autogeneration (`tk_defs.h`) |
-| [`image/`](docs/code-map.md) | the buildable image: entry (`start.S`, `start_v2.S`), self-tests, v2 main, linker scripts |
-| [`platform/linker.ld`](docs/code-map.md) | EG memory map for the from-sources build |
+| [`src/`](src/) · [guide](docs/code-map.md) | curated C: T-Kernel wrappers, drivers (sensor, resizer, IMP), services (capture, movie, playback, PTP), lib, applications |
+| [`include/`](include/) · [guide](docs/code-map.md) | headers: MMIO map ([`hw/`](include/hw/)), firmware contracts ([`fw/`](include/fw/)), T-Kernel ([`tk/`](include/tk/)), autogeneration ([`tk_defs.h`](include/tk_defs.h)) |
+| [`image/`](image/) · [guide](docs/code-map.md) | the buildable image: entry ([`start.S`](image/start.S), [`start_v2.S`](image/start_v2.S)), self-tests, v2 main, linker scripts |
+| [`platform/linker.ld`](platform/linker.ld) · [guide](docs/code-map.md) | EG memory map for the from-sources build |
 | [`docs/code-map.md`](docs/code-map.md) | code map: file → what it reconstructs → contracts → status |
-| [`docs/`](docs/code-map.md) | 26 documents of the research series (the bilingual `docs/` index is in preparation) |
+| [`docs/`](docs/) · [guide](docs/code-map.md) | 26 documents of the research series (the bilingual [`docs/`](docs/) index is in preparation) |
 | [`evidence/`](evidence/README.md) | verification reports: image manifests, QEMU/Unicorn runs, cc-check, ARM926 maps |
 | [`tools/`](tools/README.md) | scripts: image builds, verification, QEMU runs, ARM926 naming, TRON specification downloads |
 | [`release/`](release/README.md) | GitHub Release descriptions: the EG-RECON*.BIN and `.elf` images (the files themselves live in the Release, not in the tree) |
@@ -99,7 +99,7 @@ make image     # build/EG-RECON.BIN from image/ + src/lib/mem.c (tools/build_ima
 make verify    # Unicorn: selftest → memcpy/memset diff → per-function diff → QEMU run
 ```
 
-or in one command on Windows: `verify.cmd`. The QEMU step needs the `nikon-z50-display`
+or in one command on Windows: [`verify.cmd`](verify.cmd). The QEMU step needs the `nikon-z50-display`
 model from the z50-qemu-emulator repository (see "Related repositories"). Some scripts import
 the helper modules `paths`/`tools`/`rsp` from the authors' workspace — they are not part of
 this repository (per-script details: [tools/README.md](tools/README.md)).
@@ -117,7 +117,7 @@ make cccheck N=500  # compilation sample of the tree
 These targets call the scripts from the `GHIDRA_TOOLS` directory (default
 `../z50-ghidra/scripts`, the z50-ghidra repository; override the variable to change). The
 official T-Kernel 2.0 sources (`third_party/tkernel_2`) are not included either — they are
-needed only to build EG-RECON-V2 (`tools/build_kernel_image.py`; links in
+needed only to build EG-RECON-V2 ([`tools/build_kernel_image.py`](tools/build_kernel_image.py); links in
 "License and rights").
 
 ## Related repositories
@@ -128,7 +128,7 @@ needed only to build EG-RECON-V2 (`tools/build_kernel_image.py`; links in
 - [z50-sapp](https://github.com/n510z/z50-sapp/blob/main/README.md) — rescuing a bricked camera through the service menu; the safety net of the series.
 - [z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.md) — reference on the firmware layout (container, XOR keys, module pipeline, USB debugging): the basis of the hardware-safe "stock + patches" path.
 - [z50-ghidra](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/README.md) — Ghidra scripts, indexes and symbol maps: the shared pipeline (`GHIDRA_TOOLS`).
-- [z50-apps-menu](https://github.com/n510z/z50-apps-menu/blob/main/README.md) — the menu engine and launching applications from the SD card (NKA): the ABI is described in `include/fw/app_api.h`.
+- [z50-apps-menu](https://github.com/n510z/z50-apps-menu/blob/main/README.md) — the menu engine and launching applications from the SD card (NKA): the ABI is described in [`include/fw/app_api.h`](include/fw/app_api.h).
 - [z50-h264-codec](https://github.com/n510z/z50-h264-codec/blob/main/README.md) — the protocol of the hardware H.264 codec (block `0x24070000`).
 - [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/README.md) — CPU and performance: clock tree, SD limits, acceleration candidates.
 - [nikon-research-landscape](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/README.md) — mirror and index of external Nikon/Sony research.
@@ -140,7 +140,7 @@ needed only to build EG-RECON-V2 (`tools/build_kernel_image.py`; links in
   `SMP T-Kernel Version 1.00.01` string @ `0x10052F49`).
 - The Ghidra and QEMU projects — decompilation and the platform model.
 - The authors of the open-source trees identified inside ARM926 by strings (iperf 2.0.2,
-  WFA DUT) — see `docs/third-party-sources.ru.md`.
+  WFA DUT) — see [`docs/third-party-sources.ru.md`](docs/third-party-sources.ru.md).
 - The participants of the S0–S111 camera sessions and the E-01…E-04 experiments.
 
 ## License and rights
@@ -148,7 +148,7 @@ needed only to build EG-RECON-V2 (`tools/build_kernel_image.py`; links in
 This repository is published under a free license, **GNU GPL v3.0 or later**
 (`GPL-3.0-or-later`); the license text is the [LICENSE](LICENSE) file in the
 repository root. The license covers the own materials: the curated sources in
-`src/`, the headers in `include/`, the documentation, the pipeline tools and the
+[`src/`](src/), the headers in [`include/`](include/), the documentation, the pipeline tools and the
 own EG-RECON image builds. Files in this repository carry the "Reconstruction
 project — Nikon Z50 C2.60" header and keep it; no SPDX identifiers are set in
 the files — files without their own SPDX header are covered by the repository
@@ -158,14 +158,14 @@ Files that carry another license keep it and are not relicensed:
 
 | Files | License | Origin |
 | --- | --- | --- |
-| `image/kernel_libc.c`, `image/tk_syslib.S` (the `z50a15` port) | T-License 2.0 | derivative works of the T-Kernel 2.0 sources (TRON Forum) |
+| [`image/kernel_libc.c`](image/kernel_libc.c), [`image/tk_syslib.S`](image/tk_syslib.S) (the `z50a15` port) | T-License 2.0 | derivative works of the T-Kernel 2.0 sources (TRON Forum) |
 
 A built image containing these files keeps **T-License 2.0** for those parts; they
 are not relicensed. T-Kernel and T-Engine are designations of the TRON Forum. The
 third-party specifications and sources themselves (T-Kernel, T-Monitor, T2EX;
 TRON Forum, T-License) are **not included** — links only:
 [docs/tkernel2-manual.md](docs/tkernel2-manual.md) (our own handbook
-cataloguing those documents) and `tools/tron_fetch.py` (downloads the PDFs from
+cataloguing those documents) and [`tools/tron_fetch.py`](tools/tron_fetch.py) (downloads the PDFs from
 tron.org).
 
 - Stock Nikon firmware is not included in the repository in any form; function names

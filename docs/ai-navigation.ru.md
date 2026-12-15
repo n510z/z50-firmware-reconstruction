@@ -79,21 +79,21 @@
 
 | Задача | Документ |
 |---|---|
-| Границы проекта, что невозможно | `README.md`, `docs/RECONSTRUCTION-STATUS.md` |
-| Пробелы + план улучшения | `docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md` (новый), `docs/ROADMAP-FULL-FIRMWARE.md` |
-| Карта адрес→модуль | `docs/TREE-MAP.md` |
-| MMIO-регистры | `include/hw/hw_map.h` + `hw/hw_map_ext.h` (новый: LCD/оверлей/MCU/IMP) |
-| Задачи и прерывания стока | `docs/TASK-ATLAS.md`, `docs/BOOT-SEQUENCE.md` |
-| Сообщения (0x41/0x42) | `docs/MESSAGES.md` |
-| Писатели T1/T2/ресайзер | `docs/WRITERS-MAP.md`, `docs/PIPELINE-TRACES.md` |
-| Кнопки/MCU/ввод | `include/fw/exmcu.h` (новый) |
-| ОС камеры: вызовы ядра, SMP, грабли | `docs/TKERNEL2-MANUAL-RU.md` (§16 SMP, §18 уроки курсов), `docs/TKERNEL-Z50-SVC-MAP-RU.md` |
-| **Как писать приложения: что работает, что нет** | `docs/TKERNEL2-MANUAL-RU.md` §17, `emulator/docs/research/APPS-PLATFORM-RU.md` |
-| Библиотека TRON Forum (300 PDF, что прочитано) | `third_party/tron_forum/COVERAGE-2026-11-12.md`, `README.md` там же |
-| Загрузчик + Змейка (исходный проект) | `docs/LOADER-AND-APPS-RU.md`, `include/fw/app_api.h` |
-| Опыты эмулятора + адреса | `docs/EMU-EXPERIMENTS-RU.md` (новый) |
-| open gate 3:2 | `emulator/docs/TZ-S121-RU.md`, память `z50-open-gate-s122-facts` |
-| Полная хронология сборок S0–S122 | `emulator/docs/AGENTS.md` (190 КБ — искать по `Sxx`) |
+| Границы проекта, что невозможно | [`README.md`](README.md), [`docs/RECONSTRUCTION-STATUS.md`](reconstruction-status.md) |
+| Пробелы + план улучшения | [`docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md) (новый), [`docs/ROADMAP-FULL-FIRMWARE.md`](roadmap-full-firmware.md) |
+| Карта адрес→модуль | [`docs/TREE-MAP.md`](tree-map.md) |
+| MMIO-регистры | [`include/hw/hw_map.h`](../include/hw/hw_map.h) + [`hw/hw_map_ext.h`](../include/hw/hw_map_ext.h) (новый: LCD/оверлей/MCU/IMP) |
+| Задачи и прерывания стока | [`docs/TASK-ATLAS.md`](task-atlas.md), [`docs/BOOT-SEQUENCE.md`](boot-sequence.md) |
+| Сообщения (0x41/0x42) | [`docs/MESSAGES.md`](messages.md) |
+| Писатели T1/T2/ресайзер | [`docs/WRITERS-MAP.md`](writers-map.md), [`docs/PIPELINE-TRACES.md`](pipeline-traces.md) |
+| Кнопки/MCU/ввод | [`include/fw/exmcu.h`](../include/fw/exmcu.h) (новый) |
+| ОС камеры: вызовы ядра, SMP, грабли | [`docs/TKERNEL2-MANUAL-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) (§16 SMP, §18 уроки курсов), [`docs/TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md) |
+| **Как писать приложения: что работает, что нет** | [`docs/TKERNEL2-MANUAL-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §17, [`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md) |
+| Библиотека TRON Forum (300 PDF, что прочитано) | `third_party/tron_forum/COVERAGE-2026-11-12.md`, [`README.md`](README.md) там же |
+| Загрузчик + Змейка (исходный проект) | [`docs/LOADER-AND-APPS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/LOADER-AND-APPS-RU.md), [`include/fw/app_api.h`](../include/fw/app_api.h) |
+| Опыты эмулятора + адреса | [`docs/EMU-EXPERIMENTS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/EMU-EXPERIMENTS-RU.md) (новый) |
+| open gate 3:2 | [`emulator/docs/TZ-S121-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/TZ-S121-RU.md), память `z50-open-gate-s122-facts` |
+| Полная хронология сборок S0–S122 | [`emulator/docs/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/AGENTS.md) (190 КБ — искать по `Sxx`) |
 
 ---
 

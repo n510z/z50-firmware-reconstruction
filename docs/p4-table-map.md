@@ -7,7 +7,7 @@
 Tags (the tags of the original are given in Latin form): [CAM] — verified on the camera; [CAM+STATIC] — camera + statics (disassembly/decompiled code); [HYP] — an assumption, not verified.
 
 Source: tools/p4_decode_null_records.py over z50-eg-stock.bin (57e834fa…).
-A supplement to hardware-evidence/camera/s112-p4-register-analysis/ANALYSIS-RU.md [CAM].
+A supplement to [hardware-evidence/camera/s112-p4-register-analysis/ANALYSIS-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/hardware-evidence/camera/s112-p4-register-analysis/ANALYSIS-RU.md) [CAM].
 
 ## 1. The selection tables are area descriptors {base, count}
 

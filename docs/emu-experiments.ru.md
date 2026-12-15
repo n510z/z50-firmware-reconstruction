@@ -29,7 +29,7 @@ PYTHONPATH += %USERPROFILE%\Desktop\emulator\python-libs ; emulator\emulator ; e
 | `match.py` Z30/Z6/Z7 | T1/T2-строители, size-аксессор, ch8-филлер совпадают между камерами | reports/server-research/match/*.jsonl |
 | `dump_resizer_records.py` | законы T1/T2 (фазы, коэф /128, a/b) на 39 записях | reports/resizer-records.json |
 | USB S70R/S76 | живые IMP0/IMP1, причина release (`0x100e17e4`, event-бит 0x100 без done) | reports/usb-captures/s76-*/ |
-| `qemu_svc_journal_v2.py` | 12/12 обёрток `svc #6`, порядок вызовов ядра | reports/svc-journal-v2.json |
+| [`qemu_svc_journal_v2.py`](../tools/qemu_svc_journal_v2.py) | 12/12 обёрток `svc #6`, порядок вызовов ядра | reports/svc-journal-v2.json |
 
 ---
 

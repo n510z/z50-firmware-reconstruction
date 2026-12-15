@@ -87,21 +87,21 @@ Ghidra does not distinguish "dead" code from live code (example `0x2017f850`)
 
 | Task | Document |
 |---|---|
-| Project boundaries, what is impossible | `README.md`, `docs/RECONSTRUCTION-STATUS.md` |
-| Gaps + improvement plan | `docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md` (new), `docs/ROADMAP-FULL-FIRMWARE.md` |
-| The address→module map | `docs/TREE-MAP.md` |
-| MMIO registers | `include/hw/hw_map.h` + `hw/hw_map_ext.h` (new: LCD/overlay/MCU/IMP) |
-| Tasks and interrupts of the stock | `docs/TASK-ATLAS.md`, `docs/BOOT-SEQUENCE.md` |
-| Messages (0x41/0x42) | `docs/MESSAGES.md` |
-| The T1/T2/resizer writers | `docs/WRITERS-MAP.md`, `docs/PIPELINE-TRACES.md` |
-| Buttons/MCU/input | `include/fw/exmcu.h` (new) |
-| The camera OS: kernel calls, SMP, pitfalls | `docs/TKERNEL2-MANUAL-RU.md` (§16 SMP, §18 lessons of the courses), `docs/TKERNEL-Z50-SVC-MAP-RU.md` |
-| **How to write applications: what works, what does not** | `docs/TKERNEL2-MANUAL-RU.md` §17, `emulator/docs/research/APPS-PLATFORM-RU.md` |
-| The TRON Forum library (300 PDFs, what has been read) | `third_party/tron_forum/COVERAGE-2026-11-12.md`, `README.md` there |
-| The loader + Snake (the original plan) | `docs/LOADER-AND-APPS-RU.md`, `include/fw/app_api.h` |
-| Emulator experiments + addresses | `docs/EMU-EXPERIMENTS-RU.md` (new) |
-| open gate 3:2 | `emulator/docs/TZ-S121-RU.md`, the memory `z50-open-gate-s122-facts` |
-| The full chronology of builds S0–S122 | `emulator/docs/AGENTS.md` (190 KB — search by `Sxx`) |
+| Project boundaries, what is impossible | [`README.md`](README.md), [`docs/RECONSTRUCTION-STATUS.md`](reconstruction-status.md) |
+| Gaps + improvement plan | [`docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md) (new), [`docs/ROADMAP-FULL-FIRMWARE.md`](roadmap-full-firmware.md) |
+| The address→module map | [`docs/TREE-MAP.md`](tree-map.md) |
+| MMIO registers | [`include/hw/hw_map.h`](../include/hw/hw_map.h) + [`hw/hw_map_ext.h`](../include/hw/hw_map_ext.h) (new: LCD/overlay/MCU/IMP) |
+| Tasks and interrupts of the stock | [`docs/TASK-ATLAS.md`](task-atlas.md), [`docs/BOOT-SEQUENCE.md`](boot-sequence.md) |
+| Messages (0x41/0x42) | [`docs/MESSAGES.md`](messages.md) |
+| The T1/T2/resizer writers | [`docs/WRITERS-MAP.md`](writers-map.md), [`docs/PIPELINE-TRACES.md`](pipeline-traces.md) |
+| Buttons/MCU/input | [`include/fw/exmcu.h`](../include/fw/exmcu.h) (new) |
+| The camera OS: kernel calls, SMP, pitfalls | [`docs/TKERNEL2-MANUAL-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) (§16 SMP, §18 lessons of the courses), [`docs/TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md) |
+| **How to write applications: what works, what does not** | [`docs/TKERNEL2-MANUAL-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §17, [`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md) |
+| The TRON Forum library (300 PDFs, what has been read) | `third_party/tron_forum/COVERAGE-2026-11-12.md`, [`README.md`](README.md) there |
+| The loader + Snake (the original plan) | [`docs/LOADER-AND-APPS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/LOADER-AND-APPS-RU.md), [`include/fw/app_api.h`](../include/fw/app_api.h) |
+| Emulator experiments + addresses | [`docs/EMU-EXPERIMENTS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/EMU-EXPERIMENTS-RU.md) (new) |
+| open gate 3:2 | [`emulator/docs/TZ-S121-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/TZ-S121-RU.md), the memory `z50-open-gate-s122-facts` |
+| The full chronology of builds S0–S122 | [`emulator/docs/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/AGENTS.md) (190 KB — search by `Sxx`) |
 
 ---
 

@@ -84,7 +84,7 @@ the reconstructed contracts. Reproduction: `make verify`.
 3. **The physical camera** — not required for this proof and not
    touched; the project's verification pyramid: Unicorn → QEMU → camera
    (the user only).
-4. The path to a "complete firmware from the sources" is described in RECONSTRUCTION-STATUS.md
+4. The path to a "complete firmware from the sources" is described in [RECONSTRUCTION-STATUS.md](reconstruction-status.md)
    (a datatypes export from Hydra → compiling the auto-modules → growing
    the curated layer). Adding each new function to the image = 1 file +
    1 call in selftest.

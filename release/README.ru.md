@@ -11,10 +11,10 @@
 
 | Актив | Размер | SHA-256 | Из чего собран |
 |---|---|---|---|
-| `EG-RECON.BIN` | 31 404 090 Б | `14c370c6175eef121873424c641c5b9a984395dae3262c3a8af6d96e06b003dd` | `image/start.S` + `image/selftest.c` (+ `src/lib/mem.c`); код 3 440 Б |
+| `EG-RECON.BIN` | 31 404 090 Б | `14c370c6175eef121873424c641c5b9a984395dae3262c3a8af6d96e06b003dd` | [`image/start.S`](../image/start.S) + [`image/selftest.c`](../image/selftest.c) (+ [`src/lib/mem.c`](../src/lib/mem.c)); код 3 440 Б |
 | `EG-RECON-V2.BIN` | 31 404 090 Б | `33d9905f4fd184518eda030915a9c9b9c8699fe3d0573e3b5e314b90c718aaae` | официальное ядро T-Kernel 2.0 (T-License, из исходников) + порт z50a15 + `image/{start_v2.S, selftest.c, kernel_main.c}`; код 85 104 Б |
-| `EG-RECON.elf` | см. `SHA256SUMS.txt` | см. `SHA256SUMS.txt` | необработанный ELF сборки v1; адреса символов — в `EG-RECON-manifest.json` |
-| `EG-RECON-V2.elf` | см. `SHA256SUMS.txt` | см. `SHA256SUMS.txt` | необработанный ELF сборки v2; адреса символов — в `EG-RECON-V2-manifest.json` |
+| `EG-RECON.elf` | см. `SHA256SUMS.txt` | см. `SHA256SUMS.txt` | необработанный ELF сборки v1; адреса символов — в [`EG-RECON-manifest.json`](../evidence/EG-RECON-manifest.json) |
+| `EG-RECON-V2.elf` | см. `SHA256SUMS.txt` | см. `SHA256SUMS.txt` | необработанный ELF сборки v2; адреса символов — в [`EG-RECON-V2-manifest.json`](../evidence/EG-RECON-V2-manifest.json) |
 
 Инструмент сборки — GNU Arm Embedded 15.2.1. Оба `.BIN` дополнены заполнением `0xFF` до полного
 размера флеш-раздела EG (31 404 090 Б) — это **контракт загрузчика** (стершийся флеш сток читает

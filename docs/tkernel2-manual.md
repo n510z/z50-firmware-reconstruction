@@ -4,7 +4,7 @@
 
 > Archival document. Original: Z:\proshivka\firewere\docs\TKERNEL2-MANUAL-RU.md, 2026-11-10.
 
-Date: 2026-11-10. This is the principal document on the camera's OS. It brings together in one place: the official T-Kernel 2.02.00 sources (`third_party/tkernel_2`), the TRON Forum specifications (downloaded into `third_party/tron_forum`, see §15), T2EX, and the facts taken off the Z50 image (`TKERNEL-Z50-SVC-MAP-RU.md`).
+Date: 2026-11-10. This is the principal document on the camera's OS. It brings together in one place: the official T-Kernel 2.02.00 sources (`third_party/tkernel_2`), the TRON Forum specifications (downloaded into `third_party/tron_forum`, see §15), T2EX, and the facts taken off the Z50 image ([`TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md)).
 
 Extended on 2026-11-13: the whole `third_party/tron_forum` library has been analysed (300 PDF texts; the list is in `third_party/tron_forum/COVERAGE-2026-11-12.md`). Added §16 (SMP rules), §17 (how to write applications: what works and what does not) and §18 (lessons from the courses, release notes and related specifications).
 
@@ -12,7 +12,7 @@ Additional classes in §16–§18: **[QEMU]** — executed in QEMU on the real f
 
 Evidence classes, as in the whole tree: **[STATIC]** image bytes · **[CAM]** camera · **[STATIC]** static analysis of the decompiled code · **[SPEC]** official specification/header · **[HYP]** hypothesis.
 
-> **Rule No. 1.** Take the call semantics from the specifications. Take the **numbers** of the system calls, the layout of the structures and the addresses only from `TKERNEL-Z50-SVC-MAP-RU.md`. The Z50 kernel numbers calls differently from T-Kernel 2.0.
+> **Rule No. 1.** Take the call semantics from the specifications. Take the **numbers** of the system calls, the layout of the structures and the addresses only from [`TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md). The Z50 kernel numbers calls differently from T-Kernel 2.0.
 
 ---
 
@@ -321,7 +321,7 @@ The DS numbering in the Z50 **coincides** with the official `tdfncd.h`.
 
 1. The simplest way — through a stock wrapper: `blx 0x10036094` (`tk_dly_tsk`). The wrappers are
    ARM code (the address with bit0 = 0); from Thumb they are called with `blx`.
-2. One's own `svc`: take the code **from the Z50 table** (`TKERNEL-Z50-SVC-MAP-RU.md`), not
+2. One's own `svc`: take the code **from the Z50 table** ([`TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md)), not
    from `tkfncd.h`. Example: `tk_wai_flg` in the Z50 = `0x80300500`, in T-Kernel 2.0 —
    `0x80360500`. Under the stock kernel the latter code means `tk_ref_mbx`.
 
@@ -350,7 +350,7 @@ Format: prototype [SPEC] · Z50 wrapper address [STATIC] · notes. "—" means t
 | `ER tk_ref_tsk(ID tskid, T_RTSK *pk_rtsk)` | `0x100362c0` [HYP: A] | `tskid`=0 — oneself; `T_RTSK` 0x30 bytes |
 | `ER tk_inf_tsk(ID, T_ITSK*, BOOL clr)` | — | the task's CPU time (there is a DS variant `td_inf_tsk`) |
 | `ER tk_get_reg/tk_set_reg(ID, T_REGS*, T_EIT*, T_CREGS*)` | — | the task's registers (there is `td_get_reg`) |
-| `ER tk_sus_tsk/tk_rsm_tsk/tk_frsm_tsk(ID)` | no wrappers; the codes `0x80180100` / `0x80190100` [QEMU] | suspension (SUSPEND). The codes were derived from the kernel numbering and checked in QEMU (`reports/s139/sus-probe-r2.json`); one's own wrappers are in `emulator/tools/nka/exclusive.h`. On the camera they are used by "Snake without the camera" and the NES emulator [CAM, per camera owner 2026-11-12]. Limitations — §17.5, §18.1 |
+| `ER tk_sus_tsk/tk_rsm_tsk/tk_frsm_tsk(ID)` | no wrappers; the codes `0x80180100` / `0x80190100` [QEMU] | suspension (SUSPEND). The codes were derived from the kernel numbering and checked in QEMU (`reports/s139/sus-probe-r2.json`); one's own wrappers are in [`emulator/tools/nka/exclusive.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/exclusive.h). On the camera they are used by "Snake without the camera" and the NES emulator [CAM, per camera owner 2026-11-12]. Limitations — §17.5, §18.1 |
 | `ER tk_slp_tsk(TMO tmout)` | `0x100363a8` | sleep until `tk_wup_tsk` |
 | `ER tk_wup_tsk(ID tskid)` | `0x10036550` | wake up (the requests accumulate) |
 | `INT tk_can_wup(ID tskid)` | — | reset the accumulated wakeups |
@@ -1147,9 +1147,9 @@ the code-cache flush is needed on both cores (§13 item 5).
 ## 17. How to write applications for the Z50: what works and what does not
 
 This is a summary for whoever writes the program (a human or an AI). The full reference is
-`emulator/docs/research/APPS-PLATFORM-RU.md`; the build history is
-`emulator/docs/research/S138-RU.md`, `S139-RU.md`; sound is
-`emulator/docs/research/AUDIO-STACK-RU.md`. The format and ABI are in
+[`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md); the build history is
+[`emulator/docs/research/S138-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/S138-RU.md), `S139-RU.md`; sound is
+[`emulator/docs/research/AUDIO-STACK-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/AUDIO-STACK-RU.md). The format and ABI are in
 `firmware/include/fw/app_api.h`. State as of 2026-11-13.
 
 ### 17.1 The scheme
@@ -1267,7 +1267,7 @@ Do not:
 5. Do not clear other's eventflags (`TWF_CLR`), do not take other's mutexes.
 6. Do not define an interrupt handler on a taken INTID (§12.5).
 7. Do not take the system-call numbers from `tkfncd.h` — only from
-   `TKERNEL-Z50-SVC-MAP-RU.md` (§13 item 1).
+   [`TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md) (§13 item 1).
 8. Do not divide 64-bit numbers and do not call libc/libgcc functions: the linking is
    `-nostdlib`, word relocations only.
 9. Do not rely on `tk_dis_dsp` and interrupt disabling as data protection (§16).
@@ -1317,7 +1317,7 @@ ui_resume(ids)             ← tk_rsm_tsk in the reverse order
   parameters are at the address `0xc1d497dc`). In shooting mode the stream is busy
   with the microphone level indicator. Not known: the protocol for refilling
   the buffer (the event `0x4314001b`) and how to stop and give back the microphone stream.
-  Details — AUDIO-STACK-RU.md.
+  Details — [AUDIO-STACK-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/AUDIO-STACK-RU.md).
 - **Restart at exit.** The kernel chain `0x1003ac2c` → `0x10038a14`
   (`<< SYSTEM RESTART >>`) → `tm_exit(-1)` was found statically. What `tm_exit`
   does on this camera is not known; the watchdog timer in the production firmware

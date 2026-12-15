@@ -25,7 +25,7 @@ ROM vector 0x10020000 (ARM)
 ```
 
 The task start order (who is first — by the T_CTSK priorities in the inits, the full
-table of 34 entries in BOOT-SEQUENCE.md). Group 2 of the registrar = the PTP operations
+table of 34 entries in [BOOT-SEQUENCE.md](boot-sequence.md)). Group 2 of the registrar = the PTP operations
 `0x11387fe0` [STATIC/QEMU v10].
 
 ## 2. LiveView start (StartLV = 0x3)
@@ -100,6 +100,6 @@ D1F0=1 → 0x920A/0x920B [CAM].
 
 ### How to check/update the traces
 - the full graphs: `build/callgraph.json` (the trust classes in the edges);
-- the register values: `docs/WRITERS-MAP.md` (who writes);
-- the tasks/IRQs: `docs/BOOT-SEQUENCE.md`; the messages: `docs/MESSAGES.md`;
+- the register values: [`docs/WRITERS-MAP.md`](writers-map.md) (who writes);
+- the tasks/IRQs: [`docs/BOOT-SEQUENCE.md`](boot-sequence.md); the messages: [`docs/MESSAGES.md`](messages.md);
 - a regression after the edits: `verify.cmd` (ALL PASS) + `check_tree` 47,052/0.

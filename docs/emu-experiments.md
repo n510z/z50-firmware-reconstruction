@@ -30,7 +30,7 @@ PYTHONPATH += %USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependen
 | `match.py` Z30/Z6/Z7 | the T1/T2 builders, size accessor, ch8 filler match between cameras | reports/server-research/match/*.jsonl |
 | `dump_resizer_records.py` | the T1/T2 laws (phases, coefficients /128, a/b) on 39 records | reports/resizer-records.json |
 | USB S70R/S76 | live IMP0/IMP1, the release cause (`0x100e17e4`, event bit 0x100 without done) | reports/usb-captures/s76-*/ |
-| `qemu_svc_journal_v2.py` | 12/12 `svc #6` wrappers, the order of the kernel calls | reports/svc-journal-v2.json |
+| [`qemu_svc_journal_v2.py`](../tools/qemu_svc_journal_v2.py) | 12/12 `svc #6` wrappers, the order of the kernel calls | reports/svc-journal-v2.json |
 
 ---
 
