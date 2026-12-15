@@ -2,7 +2,7 @@
 
 [Русская версия](compile-100-plan.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\COMPILE-100-PLAN-RU.md, 2026-11-09.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\COMPILE-100-PLAN-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/COMPILE-100-PLAN-RU.md), 2026-11-09.
 
 
 Date: 2026-11-09. The `strict` metric — every file of the tree individually passes

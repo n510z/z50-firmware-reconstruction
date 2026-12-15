@@ -2,7 +2,7 @@
 
 [Русская версия](camera-playbook.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\CAMERA-PLAYBOOK-RU.md, 2026-11-07.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\CAMERA-PLAYBOOK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/CAMERA-PLAYBOOK-RU.md), 2026-11-07.
 
 Tags (the tags of the original are given in Latin form): [CAM] — confirmed on the camera; [EMU] — only a model/emulator (Unicorn/QEMU/test stand); [HYP] — hypothesis, not verified.
 

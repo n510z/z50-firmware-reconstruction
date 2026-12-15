@@ -52,4 +52,4 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\firewere\build — манифесты EG-RECON-manifest.json и EG-RECON-V2-manifest.json, 2026-11-08…2026-11-12
+workspace: Z:\proshivka\firewere\build (только локально) — манифесты EG-RECON-manifest.json и EG-RECON-V2-manifest.json, 2026-11-08…2026-11-12

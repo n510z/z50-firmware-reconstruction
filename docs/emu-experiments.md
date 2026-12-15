@@ -2,11 +2,11 @@
 
 [Русская версия](emu-experiments.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\EMU-EXPERIMENTS-RU.md, 2026-11-09.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\EMU-EXPERIMENTS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/EMU-EXPERIMENTS-RU.md), 2026-11-09.
 
 
 Date: 2026-11-09. Goal: to collect in one place those emulator runs
-(`<workspace>\emulator`) and addresses that directly improve the `firewere/`
+(`<workspace>\emulator`) and addresses that directly improve the [`firewere/`](../README.md)
 tree — so that the next session (or the AI) does not look for them anew through
 the 190-KB `AGENTS.md`. Classes: [CAM] camera, [QEMU] QEMU-natively, [UNI]
 Unicorn, [STATIC] statics, [EMU] model.
@@ -114,5 +114,5 @@ PYTHONPATH += %USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependen
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the
   repository).

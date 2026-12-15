@@ -88,4 +88,4 @@ EG module loads at `0x10020000`). The self-test numbers come from
 
 ## Provenance
 
-workspace: Z:\proshivka\firewere — the firmware/src, firmware/include, firmware/image, firmware/platform trees, series 2026-11-06…2026-11-13
+workspace: [EG reconstruction](../README.md) — the firmware/src, firmware/include, firmware/image, firmware/platform trees, series 2026-11-06…2026-11-13

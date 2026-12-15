@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """test_snake_host.py — проверка ядра «Змейки» хостовым gcc, без камеры.
 
-Собирает firmware/src/apps/snake/snake_core.c + харнес, прогоняет сценарии
+Собирает src/apps/snake/snake_core.c + харнес, прогоняет сценарии
 (движение, еда, стена, самопересечение, разворот-180, пауза) и рисует кадр
 в PPM из поверхности 0x107. Это проверка игровой логики и рендера, НЕ камеры.
 """
@@ -18,8 +18,8 @@ except ImportError:
     from tools.paths import MSYS_BIN
 
 ROOT = Path(__file__).resolve().parent.parent
-INC = ROOT / "firmware" / "include"
-CORE = ROOT / "firmware" / "src" / "apps" / "snake" / "snake_core.c"
+INC = ROOT / "include"
+CORE = ROOT / "src" / "apps" / "snake" / "snake_core.c"
 
 HARNESS = r"""
 #include <stdio.h>

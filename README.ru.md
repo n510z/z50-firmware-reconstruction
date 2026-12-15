@@ -1,5 +1,28 @@
 # z50-firmware-reconstruction — читаемая реконструкция модуля EG прошивки Nikon Z50
 
+<!-- quick-start -->
+## Проверка EG-RECON · Test EG-RECON
+
+| Русский | English |
+|---|---|
+| Установите Python 3.12 и Arm GNU Toolchain. Добавьте `arm-none-eabi-gcc`, `objcopy` и `nm` с тем же префиксом в PATH. Проверено с GCC 15.2.1. | Install Python 3.12 and Arm GNU Toolchain. Put `arm-none-eabi-gcc`, `arm-none-eabi-objcopy` and `arm-none-eabi-nm` on PATH. Tested with GCC 15.2.1. |
+| `build/EG-RECON.BIN` — тестовый образ для эмуляции. **Не устанавливайте на камеру.** Самотест в Unicorn должен вывести `PASS`. Для сравнения со штатным EG понадобится собственный оригинал. | `build/EG-RECON.BIN` is a test image for emulation. **Do not install it on a camera.** The Unicorn self-test should report `PASS`. Comparing against stock EG requires your own original image. |
+
+**PowerShell · из корня проекта / from the repository root**
+
+```powershell
+py -3.12 -m pip install unicorn==2.1.4
+py -3.12 tools/build_image.py
+py -3.12 tools/verify_recon.py selftest
+```
+
+**RU** · [Что восстановлено](docs/reconstruction-status.ru.md) · [Проверка](docs/proof-of-working.ru.md) · [Карта исходников](docs/code-map.ru.md)
+
+**EN** · [Reconstruction status](docs/reconstruction-status.md) · [Verification](docs/proof-of-working.md) · [Source map](docs/code-map.md)
+
+[Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/README.ru.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md)
+<!-- /quick-start -->
+
 [English version](README.md)
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
@@ -171,5 +194,5 @@ TRON Forum, T-License) в репозиторий **не входят** — то�
 ## Первоисточники
 
 workspace: Z:\proshivka\firewere — исходный проект реконструкции (README, src, image, tools; серия 2026-11)
-workspace: Z:\proshivka\emulator — модель QEMU nikon-z50-display и прогоны-доказательства
-workspace: Z:\proshivka\github\z50-ghidra — общий конвейер Ghidra (scripts/, цели GHIDRA_TOOLS)
+workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — модель QEMU nikon-z50-display и прогоны-доказательства
+workspace: Z:\proshivka\github\z50-ghidra (только локально) — общий конвейер Ghidra (scripts/, цели GHIDRA_TOOLS)

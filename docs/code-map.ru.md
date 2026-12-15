@@ -87,4 +87,4 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\firewere — дерево firmware/src, firmware/include, firmware/image, firmware/platform, серия 2026-11-06…2026-11-13
+workspace: [Реконструкция EG](../README.ru.md) — дерево firmware/src, firmware/include, firmware/image, firmware/platform, серия 2026-11-06…2026-11-13

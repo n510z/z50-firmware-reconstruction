@@ -2,7 +2,7 @@
 
 [English version](keymap-z50.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\KEYMAP-Z50-RU.md, 2026-11-09.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\KEYMAP-Z50-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/KEYMAP-Z50-RU.md), 2026-11-09.
 
 
 Дата: 2026-11-09. Камера: прошивка **S70R** (`EG1630UC.BIN`, sha `1c3f76fb…`),

@@ -2,7 +2,7 @@
 
 [Русская версия](a2-lv-runbook.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\A2-LV-RUNBOOK.md, 2026-11-08.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\A2-LV-RUNBOOK.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/A2-LV-RUNBOOK.md), 2026-11-08.
 
 Date: 2026-11-08. Context: Stage 2 of the "Recreation and improvement" plan.
 Goal: to bring StartLV to an honest return in emulation (live LV — the Tier 3 metric).
@@ -64,7 +64,7 @@ tail; the function is NOT decompiled — between the files services/system
 
 - [x] the setter contract decoded (this table);
 - [x] the producer addresses/criteria collected;
-- [x] the runner implemented: `emulator/emulator/lv_step46_probe.py` +
+- [x] the runner implemented: [`emulator/emulator/lv_step46_probe.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/lv_step46_probe.py) +
       `lv_step46_runner.py` (2026-11-08). Deviation from plan item 2: the message
       buffer lives in the stack scratch of the call (Session.input payload — the path
       proven by mode2ack for 0x10193908), MALLOC is not needed: branch 0xa

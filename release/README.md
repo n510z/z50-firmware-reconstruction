@@ -57,4 +57,4 @@ Not proven, never attempted:
 
 ## Provenance
 
-workspace: Z:\proshivka\firewere\build — the EG-RECON-manifest.json and EG-RECON-V2-manifest.json manifests, 2026-11-08…2026-11-12
+workspace: Z:\proshivka\firewere\build (local only) — the EG-RECON-manifest.json and EG-RECON-V2-manifest.json manifests, 2026-11-08…2026-11-12

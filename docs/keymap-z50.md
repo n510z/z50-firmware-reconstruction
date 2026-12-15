@@ -2,7 +2,7 @@
 
 [Русская версия](keymap-z50.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\KEYMAP-Z50-RU.md, 2026-11-09.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\KEYMAP-Z50-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/KEYMAP-Z50-RU.md), 2026-11-09.
 
 
 Date: 2026-11-09. Camera: firmware **S70R** (`EG1630UC.BIN`, sha `1c3f76fb…`),

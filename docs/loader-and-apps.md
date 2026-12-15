@@ -2,7 +2,7 @@
 
 [Русская версия](loader-and-apps.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\LOADER-AND-APPS-RU.md, 2026-11-09.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\LOADER-AND-APPS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/LOADER-AND-APPS-RU.md), 2026-11-09.
 
 Tags (the tags of the original are given in Latin form): [CAM] — verified on the camera; [HYP] — hypothesis, not yet verified; [STATIC] — from statics (disassembly/decompiled code); [QEMU] — executed in QEMU on the real firmware kernel.
 

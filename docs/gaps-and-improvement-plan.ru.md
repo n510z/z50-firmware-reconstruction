@@ -2,11 +2,11 @@
 
 [English version](gaps-and-improvement-plan.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\GAPS-AND-IMPROVEMENT-PLAN-RU.md, 2026-11-09.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\GAPS-AND-IMPROVEMENT-PLAN-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md), 2026-11-09.
 
 
-Дата: 2026-11-09. Основание: полный обход дерева `firewere/` (47 065 функций,
-19 курированных модулей, 125 модулей `auto/`), эмулятора `emulator/` и исходной
+Дата: 2026-11-09. Основание: полный обход дерева [`firewere/`](../README.ru.md) (47 065 функций,
+19 курированных модулей, 125 модулей `auto/`), эмулятора [`emulator/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) и исходной
 документации `%USERPROFILE%\Desktop\ori\work\nikon-z50`. Дополняет
 [GAPS-AND-ANSWERS.md](gaps-and-answers.ru.md) и [ROADMAP-FULL-FIRMWARE.md](roadmap-full-firmware.ru.md),
 ничего в них не отменяя.

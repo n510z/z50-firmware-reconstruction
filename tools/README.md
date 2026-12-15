@@ -85,5 +85,5 @@ z50-qemu-emulator repository.
 
 ## Provenance
 
-workspace: Z:\proshivka\firewere\tools — the script directory of the original project, series 2026-11-06…2026-11-10
-workspace: Z:\proshivka\emulator — the nikon-z50-display QEMU model used by the qemu_* scripts
+workspace: [`firewere/tools`](https://github.com/n510z/z50-firmware-re/tree/main/z50-ghidra/scripts) — the script directory of the original project, series 2026-11-06…2026-11-10
+workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — the nikon-z50-display QEMU model used by the qemu_* scripts

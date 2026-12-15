@@ -2,7 +2,7 @@
 
 [English version](tkernel-z50-svc-map.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\TKERNEL-Z50-SVC-MAP-RU.md, 2026-11-10.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md), 2026-11-10.
 
 
 Дата: 2026-11-10. Источник: прямой скан стокового образа

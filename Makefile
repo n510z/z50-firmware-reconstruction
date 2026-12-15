@@ -7,12 +7,12 @@
 #
 # Декомпилированное дерево (экспорт Ghidra вашей собственной прошивки) НЕ входит
 # в репозиторий: цели конвейера вызывают скрипты из GHIDRA_TOOLS (по умолчанию
-# ../z50-ghidra/scripts — репозиторий z50-ghidra; путь переопределяется).
+# ../z50-firmware-re/z50-ghidra/scripts — репозиторий z50-ghidra; путь переопределяется).
 
 PYTHON  ?= python
 CROSS   ?= arm-none-eabi-gcc
 N       ?= 500
-GHIDRA_TOOLS ?= ../z50-ghidra/scripts
+GHIDRA_TOOLS ?= ../z50-firmware-re/z50-ghidra/scripts
 
 .PHONY: all symbols import check cccheck srccheck elf stats image verify clean docs
 

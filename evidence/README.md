@@ -83,5 +83,5 @@ root README; the code map is [../docs/code-map.md](../docs/code-map.md).
 
 ## Provenance
 
-workspace: Z:\proshivka\firewere\build — the JSON verification reports and manifests, series 2026-11-07…2026-11-12
-workspace: Z:\proshivka\emulator — the nikon-z50-display QEMU runs (qemu-evidence/, qemu-trace/)
+workspace: Z:\proshivka\firewere\build (local only) — the JSON verification reports and manifests, series 2026-11-07…2026-11-12
+workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — the nikon-z50-display QEMU runs (qemu-evidence/, qemu-trace/)

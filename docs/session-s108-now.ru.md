@@ -2,7 +2,7 @@
 
 [English version](session-s108-now.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\SESSION-S108-NOW.md, 2026-11-07.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\SESSION-S108-NOW.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/SESSION-S108-NOW.md), 2026-11-07.
 
 Обозначения (теги оригинала приведены к латинским): [CAM] — факт из камерной сессии; [CAM S22] — из камерной сессии S22.
 

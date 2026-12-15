@@ -2,7 +2,7 @@
 
 [Русская версия](reconstruction-status.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\RECONSTRUCTION-STATUS.md, 2026-11-12.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\RECONSTRUCTION-STATUS.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/RECONSTRUCTION-STATUS.md), 2026-11-12.
 
 Tags (the tags of the original are given in Latin form): [CAM] — proven on camera; [CAM Snn] — proven on camera, reference to blueprint item Snn; [CAM blob] — proven on camera (sensor blob); [CAM+STATIC] — camera/static correlation; [STATIC] — statics (decompiled code/disassembly); [QEMU] — executed in QEMU; [UNI] — Unicorn; [HYP] — assumption (source tags [ГИПОТЕЗА]/[П]/[H]); [SYNTH] — synthetic input, not camera data; [SEND] — the "sender" marker of the [MESSAGES.md](messages.md) message table (not an evidence class).
 

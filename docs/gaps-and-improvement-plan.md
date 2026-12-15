@@ -2,11 +2,11 @@
 
 [Русская версия](gaps-and-improvement-plan.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\GAPS-AND-IMPROVEMENT-PLAN-RU.md, 2026-11-09.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\GAPS-AND-IMPROVEMENT-PLAN-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md), 2026-11-09.
 
 
-Date: 2026-11-09. Basis: a full walk of the `firewere/` tree (47,065 functions,
-19 curated modules, 125 `auto/` modules), of the `emulator/` emulator and of the
+Date: 2026-11-09. Basis: a full walk of the [`firewere/`](../README.md) tree (47,065 functions,
+19 curated modules, 125 `auto/` modules), of the [`emulator/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) emulator and of the
 source documentation in `%USERPROFILE%/…`. It complements
 [GAPS-AND-ANSWERS.md](gaps-and-answers.md) and [ROADMAP-FULL-FIRMWARE.md](roadmap-full-firmware.md),
 cancelling nothing in them.

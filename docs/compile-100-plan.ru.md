@@ -2,7 +2,7 @@
 
 [English version](compile-100-plan.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\COMPILE-100-PLAN-RU.md, 2026-11-09.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\COMPILE-100-PLAN-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/COMPILE-100-PLAN-RU.md), 2026-11-09.
 
 
 Дата: 2026-11-09. Метрика `strict` — каждый файл дерева по отдельности проходит

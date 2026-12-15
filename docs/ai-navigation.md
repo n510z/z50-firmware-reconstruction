@@ -2,7 +2,7 @@
 
 [Русская версия](ai-navigation.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\AI-NAVIGATION-RU.md, 2026-11-09.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\AI-NAVIGATION-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/AI-NAVIGATION-RU.md), 2026-11-09.
 
 
 Date: 2026-11-09. For the AI and a human: the tree `firewere/firmware/auto/` is
@@ -62,7 +62,7 @@ for reading and search**, like Ghidra, but in the form of files.
 6. **`docs/` maps by topic** (see §4) — if you are looking not for a function
    but for a mechanism.
 
-An accelerator tool on the emulator side: `emulator/tools/eg_query.py`
+An accelerator tool on the emulator side: [`emulator/tools/eg_query.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/eg_query.py)
 (`func|callers|callees|xref|const|str|dis`) over the SQLite atlas
 `reports/eg-atlas/` — faster than manual greps over 47k files.
 
@@ -140,5 +140,5 @@ not in the script.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the
   repository).

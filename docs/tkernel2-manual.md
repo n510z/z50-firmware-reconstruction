@@ -2,7 +2,7 @@
 
 [Русская версия](tkernel2-manual.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\TKERNEL2-MANUAL-RU.md, 2026-11-10.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\TKERNEL2-MANUAL-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md), 2026-11-10.
 
 Date: 2026-11-10. This is the principal document on the camera's OS. It brings together in one place: the official T-Kernel 2.02.00 sources (`third_party/tkernel_2`), the TRON Forum specifications (downloaded into `third_party/tron_forum`, see §15), T2EX, and the facts taken off the Z50 image ([`TKERNEL-Z50-SVC-MAP-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md)).
 
@@ -723,7 +723,7 @@ FAT12/16/32 + LFN are built in (`FIMP_FAT`). **Z50:** not used; Nikon has its ow
 | close `file_close(ctx)` | `0x102e36d2` | [CAM] S20 |
 | low-level read by the handle (opcode 8) | `0x102924ca` | [STATIC] — do not use directly, take `0x102e37b8` |
 
-Ready-made helpers: `z50_open_read`, `z50_read` in `emulator/tools/nka/z50.h`
+Ready-made helpers: `z50_open_read`, `z50_read` in [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h)
 (they read in 16 KB chunks into memory from `malloc`). The reading rules — §17.4.
 
 ### 10.3 Program loading (`pm_*`, PM = 14) and the calendar (`dt_*`, DT = 15)
@@ -1207,7 +1207,7 @@ once; the application is a file on the card, changed without reflashing.
 | `touch` | `0xc18171a4` | [CAM] by reading over USB |
 | `stop_request`, `log` | internal | [UNI] |
 
-**The header `emulator/tools/nka/z50.h`** (direct C2.60 addresses, no
+**The header [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h)** (direct C2.60 addresses, no
 reflashing needed):
 
 | what | how |
@@ -1279,7 +1279,7 @@ the application and react to the buttons [CAM]. To prevent this, the application
 suspends the six UI tasks (the names taken off the camera over USB):
 `APPIDLE`, `APPMENU`, `APPPLAY`, `APPLV`, `APPMSG`, `APPTHUMB`.
 
-The order (`emulator/tools/nka/snake_x.c`):
+The order ([`emulator/tools/nka/snake_x.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/snake_x.c)):
 
 ```
 tk_dly_tsk(300)            ← the menu handler has returned
@@ -1372,12 +1372,12 @@ The exact signatures and the fields of `z50_osd_t` are in `z50.h`. Working sampl
 ### 17.8 Building and the verification order
 
 1. The source `emulator/tools/nka/<name>.c`, a line in the `APPS` dictionary in
-   `emulator/tools/build_nka.py`; the build `build_nka.py <name> --output <file>`
+   [`emulator/tools/build_nka.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/build_nka.py); the build `build_nka.py <name> --output <file>`
    (arm-none-eabi-gcc, Thumb, address 0; the image and the bss — no more than 512 KB each).
 2. The logic without the camera — as a separate file and a test on the PC (like `snake_core.c` and
    `tools/test_snake_host.py`).
 3. The application as a whole — in Unicorn with substitute services
-   (`emulator/test_apps_s140.py`, the `Machine` class).
+   ([`emulator/test_apps_s140.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/test_apps_s140.py), the `Machine` class).
 4. A new firmware or kernel call — first in QEMU on the real kernel: the probe
    writes the result into a file on the card (`sustest.c`, `emulator/diag_task_probe.py
    --mounted-sd`; on a busy computer — `emulator/slow_host.py K …`).

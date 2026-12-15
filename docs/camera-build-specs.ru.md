@@ -2,7 +2,7 @@
 
 [English version](camera-build-specs.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\CAMERA-BUILD-SPECS.md, 2026-11-07.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\CAMERA-BUILD-SPECS.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/CAMERA-BUILD-SPECS.md), 2026-11-07.
 
 Обозначения (теги оригинала приведены к латинским): [CAM] — данные, снятые с камеры; [CAM S22] — то же, из камерной сессии S22.
 

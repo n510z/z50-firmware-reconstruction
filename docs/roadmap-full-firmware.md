@@ -2,7 +2,7 @@
 
 [Русская версия](roadmap-full-firmware.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\ROADMAP-FULL-FIRMWARE.md, 2026-11-07.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\ROADMAP-FULL-FIRMWARE.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/ROADMAP-FULL-FIRMWARE.md), 2026-11-07.
 
 Tags (the tags of the original are given in Latin form): [CAM] — data from the camera; [SYNTH] — synthetic input, not camera data; [HYP] — assumption ([П]) or hypothesis ([Г]); [EMU] — model/emulator only.
 Date: 2026-11-07. Basis: reconnaissance of three directions (camera procedures,

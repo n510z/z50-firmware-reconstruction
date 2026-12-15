@@ -83,5 +83,5 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\firewere\build — JSON-отчёты верификации и манифесты, серия 2026-11-07…2026-11-12
-workspace: Z:\proshivka\emulator — прогоны QEMU nikon-z50-display (qemu-evidence/, qemu-trace/)
+workspace: Z:\proshivka\firewere\build (только локально) — JSON-отчёты верификации и манифесты, серия 2026-11-07…2026-11-12
+workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — прогоны QEMU nikon-z50-display (qemu-evidence/, qemu-trace/)

@@ -2,7 +2,7 @@
 
 [Русская версия](camera-build-specs.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\CAMERA-BUILD-SPECS.md, 2026-11-07.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\CAMERA-BUILD-SPECS.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/CAMERA-BUILD-SPECS.md), 2026-11-07.
 
 Tags (the tags of the original are given in Latin form): [CAM] — data captured from the camera; [CAM S22] — the same, from camera session S22.
 Date: 2026-11-07. Each build = one edit on an S70R-class base (USB debug +

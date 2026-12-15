@@ -2,7 +2,7 @@
 
 [Русская версия](session-s108-now.ru.md)
 
-> Archival document. Original: Z:\proshivka\firewere\docs\SESSION-S108-NOW.md, 2026-11-07.
+> Archival document. Original: [`Z:\proshivka\firewere\docs\SESSION-S108-NOW.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/SESSION-S108-NOW.md), 2026-11-07.
 
 Tags (the tags of the original are given in Latin form): [CAM] — a fact from a camera session; [CAM S22] — from camera session S22.
 Date: 2026-11-07. The base: on the camera S108 (open gate, the USB debug FEE0/FEE2/FEE3/FEE5/FEE6,

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """build_image.py — сборка EG-RECON.BIN ИЗ ИСХОДНИКОВ (не из стокового образа).
 
-Вход : firmware/image/start.S + firmware/image/selftest.c + firmware/src/lib/mem.c
+Вход : image/start.S + image/selftest.c + src/{drivers,lib}
 Выход: build/EG-RECON.BIN (raw, грузится на 0x10020000) + build/EG-RECON.elf +
        build/EG-RECON-manifest.json (SHA-256, адреса символов: checkpoint/results).
 
-Тулчейн: .toolchain/xpack-arm-none-eabi-gcc-*/bin (скачивается tools/fetch_toolchain.sh)
+Тулчейн: .toolchain/xpack-arm-none-eabi-gcc-*/bin
 или arm-none-eabi-gcc в PATH.
 """
 import json
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-IMG = ROOT / "firmware" / "image"
+IMG = ROOT / "image"
 OUT = ROOT / "build"
 TC_GLOB = ".toolchain/xpack-arm-none-eabi-gcc-*/bin"
 
@@ -48,16 +48,22 @@ def run(cmd, **kw):
 
 def main() -> int:
     gcc = find_gcc()
-    bindir = str(Path(gcc).parent)
+    def binutil(name):
+        program = "arm-none-eabi-" + name
+        found = shutil.which(program, path=str(Path(gcc).parent)) or shutil.which(program)
+        if not found:
+            raise SystemExit(f"Missing {program} in the Arm toolchain or PATH")
+        return found
+
     OUT.mkdir(exist_ok=True)
     elf = OUT / "EG-RECON.elf"
     binf = OUT / "EG-RECON.BIN"
 
     sources = [IMG / "start.S", IMG / "selftest.c",
-               ROOT / "firmware" / "src" / "drivers" / "imp_tiles.c",
-               ROOT / "firmware" / "src" / "lib" / "stage_dims.c",
-               ROOT / "firmware" / "src" / "drivers" / "sensor_request.c",
-               ROOT / "firmware" / "src" / "lib" / "stage_select.c"]
+               ROOT / "src" / "drivers" / "imp_tiles.c",
+               ROOT / "src" / "lib" / "stage_dims.c",
+               ROOT / "src" / "drivers" / "sensor_request.c",
+               ROOT / "src" / "lib" / "stage_select.c"]
     objs = []
     for src in sources:
         obj = OUT / (src.stem + ".o")
@@ -69,11 +75,11 @@ def main() -> int:
          "-Wl,-Map," + str(OUT / "EG-RECON.map"),
          "-o", str(elf), *[str(o) for o in objs]])
 
-    run([str(Path(bindir) / "arm-none-eabi-objcopy.exe"), "-O", "binary", str(elf), str(binf)])
+    run([binutil("objcopy"), "-O", "binary", str(elf), str(binf)])
 
     # Символы верификации из ELF-карты
     syms = {}
-    nm = run([str(Path(bindir) / "arm-none-eabi-nm.exe"), str(elf)]).stdout
+    nm = run([binutil("nm"), str(elf)]).stdout
     for line in nm.splitlines():
         parts = line.split()
         if len(parts) == 3 and parts[2] in ("recon_checkpoint", "recon_results",
@@ -95,7 +101,7 @@ def main() -> int:
         binf.write_bytes(data)
     manifest = {
         "image": "EG-RECON.BIN",
-        "built_from": "firmware/image/start.S + firmware/image/selftest.c (+ firmware/src/lib/mem.c)",
+        "built_from": " + ".join(p.relative_to(ROOT).as_posix() for p in sources),
         "origin": "source-only; stock EG bytes were NOT used",
         "code_size": code_size,
         "padding": "0xFF erased-flash fill to EG flash partition size (loader contract)",

@@ -2,7 +2,7 @@
 
 [English version](roadmap-full-firmware.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\ROADMAP-FULL-FIRMWARE.md, 2026-11-07.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\ROADMAP-FULL-FIRMWARE.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/ROADMAP-FULL-FIRMWARE.md), 2026-11-07.
 
 Обозначения (теги оригинала приведены к латинским): [CAM] — данные с камеры; [SYNTH] — синтетический вход, не данные камеры; [HYP] — предположение; [EMU] — только модель/эмулятор; [HYP] — гипотеза.
 

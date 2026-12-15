@@ -2,7 +2,7 @@
 
 [English version](loader-and-apps.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\LOADER-AND-APPS-RU.md, 2026-11-09.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\LOADER-AND-APPS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/LOADER-AND-APPS-RU.md), 2026-11-09.
 
 Обозначения (теги оригинала приведены к латинским): [CAM] — проверено на камере; [HYP] — гипотеза, ещё не проверено; [STATIC] — из статики (дизасемблирование/декомпилят); [QEMU] — исполнено в QEMU на настоящем ядре прошивки.
 

@@ -2,12 +2,12 @@
 
 [English version](emu-experiments.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\EMU-EXPERIMENTS-RU.md, 2026-11-09.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\EMU-EXPERIMENTS-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/EMU-EXPERIMENTS-RU.md), 2026-11-09.
 
 
 Дата: 2026-11-09. Цель: собрать в одном месте те прогоны эмулятора
 (`<workspace>\emulator`) и адреса, которые напрямую улучшают дерево
-`firewere/` — чтобы следующая сессия (или ИИ) не искала их заново по 190-КБ
+[`firewere/`](../README.ru.md) — чтобы следующая сессия (или ИИ) не искала их заново по 190-КБ
 `AGENTS.md`. Классы: [CAM] камера, [QEMU] QEMU-нативно, [UNI] Unicorn, [STATIC] статика, [EMU] модель.
 
 Запуск Python (из памяти проекта):
@@ -97,4 +97,4 @@ PYTHONPATH += %USERPROFILE%\Desktop\emulator\python-libs ; emulator\emulator ; e
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

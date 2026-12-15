@@ -85,5 +85,5 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\firewere\tools — каталог скриптов исходного проекта, серия 2026-11-06…2026-11-10
-workspace: Z:\proshivka\emulator — модель QEMU nikon-z50-display, к которой обращаются qemu_*-скрипты
+workspace: [`firewere/tools`](https://github.com/n510z/z50-firmware-re/tree/main/z50-ghidra/scripts) — каталог скриптов исходного проекта, серия 2026-11-06…2026-11-10
+workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — модель QEMU nikon-z50-display, к которой обращаются qemu_*-скрипты

@@ -2,7 +2,7 @@
 
 [English version](reconstruction-status.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\RECONSTRUCTION-STATUS.md, 2026-11-12.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\RECONSTRUCTION-STATUS.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/RECONSTRUCTION-STATUS.md), 2026-11-12.
 
 Обозначения (теги оригинала приведены к латинским): [CAM] — доказано на камере; [К Snn] — доказано на камере, ссылка на пункт блюпринта Snn; [CAM blob] — доказано на камере (блоб сенсора); [CAM+STATIC] — корреляция камеры и статики; [STATIC] — статика (декомпилят/дизасемблирование); [QEMU] — исполнено в QEMU; [UNI] — Unicorn; [HYP]/[HYP]/[HYP] — предположение; [SYNTH] — синтетические данные, не данные камеры; [SEND] — маркер «отправитель» из таблицы сообщений [MESSAGES.md](messages.md) (не класс доказательности).
 

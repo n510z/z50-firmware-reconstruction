@@ -2,7 +2,7 @@
 
 [English version](a2-lv-runbook.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\firewere\docs\A2-LV-RUNBOOK.md, 2026-11-08.
+> Архивный документ. Первоисточник: [`Z:\proshivka\firewere\docs\A2-LV-RUNBOOK.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/A2-LV-RUNBOOK.md), 2026-11-08.
 
 
 Дата: 2026-11-08. Контекст: Этап 2 плана «Воссоздание и улучшение».
@@ -65,7 +65,7 @@ tail; функция НЕ декомпилирована — между файл
 
 - [x] контракт сеттера декодирован (эта таблица);
 - [x] адреса продюсера/критерии собраны;
-- [x] runner реализован: `emulator/emulator/lv_step46_probe.py` +
+- [x] runner реализован: [`emulator/emulator/lv_step46_probe.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/lv_step46_probe.py) +
       `lv_step46_runner.py` (2026-11-08). Отклонение от плана п.2: буфер
       сообщения живёт в стек-scratch вызова (Session.input payload — путь,
       доказанный mode2ack для 0x10193908), MALLOC не нужен: ветка 0xa
