@@ -1,19 +1,24 @@
 # z50-firmware-reconstruction — читаемая реконструкция модуля EG прошивки Nikon Z50
 
+[English version](README.md)
+
 <!-- quick-start -->
-## Проверка EG-RECON · Test EG-RECON
+**RU**  Здесь отдельные функции модуля EG Nikon Z50 восстановлены на C. Соберите их в тестовый образ и выполните ARM-код на виртуальном процессоре Unicorn.
+
+**EN**  Selected Nikon Z50 EG functions have been reconstructed in C. Build them into a test image and execute the ARM code on a virtual CPU in Unicorn.
+
+## Проверка на ПК · Check on your PC
 
 | Русский | English |
 |---|---|
-| Установите Python 3.12 и Arm GNU Toolchain. Добавьте `arm-none-eabi-gcc`, `objcopy` и `nm` с тем же префиксом в PATH. Проверено с GCC 15.2.1. | Install Python 3.12 and Arm GNU Toolchain. Put `arm-none-eabi-gcc`, `arm-none-eabi-objcopy` and `arm-none-eabi-nm` on PATH. Tested with GCC 15.2.1. |
-| `build/EG-RECON.BIN` — тестовый образ для эмуляции. **Не устанавливайте на камеру.** Самотест в Unicorn должен вывести `PASS`. Для сравнения со штатным EG понадобится собственный оригинал. | `build/EG-RECON.BIN` is a test image for emulation. **Do not install it on a camera.** The Unicorn self-test should report `PASS`. Comparing against stock EG requires your own original image. |
+| Нужны Python 3.12 и Arm GNU Toolchain. Добавьте папку bin с `arm-none-eabi-gcc`, `arm-none-eabi-nm` и `arm-none-eabi-objcopy` в PATH. Проверено с GCC 15.2.1. | Use Python 3.12 and Arm GNU Toolchain. Add the bin folder containing `arm-none-eabi-gcc`, `arm-none-eabi-nm` and `arm-none-eabi-objcopy` to PATH. Tested with GCC 15.2.1. |
+| `EG-RECON-PASS` означает успешную сборку и самотест. **Образ предназначен только для эмулятора.** | `EG-RECON-PASS` confirms the build and self-test. **Use the image only in emulation.** |
 
-**PowerShell · из корня проекта / from the repository root**
+**Code → Download ZIP** · Распакуйте проект и откройте PowerShell в папке с [reproduce.py](reproduce.py). / Extract the project and open PowerShell in the folder containing [reproduce.py](reproduce.py).
 
 ```powershell
 py -3.12 -m pip install unicorn==2.1.4
-py -3.12 tools/build_image.py
-py -3.12 tools/verify_recon.py selftest
+py -3.12 -B reproduce.py
 ```
 
 **RU** · [Что восстановлено](docs/reconstruction-status.ru.md) · [Проверка](docs/proof-of-working.ru.md) · [Карта исходников](docs/code-map.ru.md)
@@ -21,9 +26,8 @@ py -3.12 tools/verify_recon.py selftest
 **EN** · [Reconstruction status](docs/reconstruction-status.md) · [Verification](docs/proof-of-working.md) · [Source map](docs/code-map.md)
 
 [Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-emu-sources/README.ru.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md)
-<!-- /quick-start -->
 
-[English version](README.md)
+<!-- /quick-start -->
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
 
@@ -114,16 +118,12 @@ EG-RECON и EG-RECON-V2**, собираемые только из исходни
 
 Сборка и доказательство (проверено с GNU Arm Embedded 15.2.1, Python 3, Unicorn):
 
-```bash
-make image     # build/EG-RECON.BIN из image/ + src/lib/mem.c (tools/build_image.py)
-make verify    # Unicorn: selftest → дифф memcpy/memset → дифф функций → QEMU-прогон
+```powershell
+py -3.12 tools/build_image.py
+py -3.12 tools/verify_recon.py selftest
 ```
 
-или одной командой в Windows: [`verify.cmd`](verify.cmd). Для QEMU-прогона нужна модель
-`nikon-z50-display` из репозитория z50-qemu-emulator (см. «Связанные репозитории»).
-Часть скриптов импортирует вспомогательные модули `paths`/`tools`/`rsp` из рабочей области
-авторов — они в репозиторий не входят (подробности по каждому скрипту:
-[tools/README.ru.md](tools/README.ru.md)).
+Для сохранения образа локально используйте эти команды. Команды make verify и verify.cmd дополнительно требуют оригинальный EG и окружение QEMU.
 
 Декомпилированное дерево (`firmware/auto` — экспорт Ghidra) в репозиторий **не входит** и не
 распространяется: конвейер питается экспортом Ghidra из **вашей собственной** прошивки:
